@@ -49,6 +49,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 ## Files
 
 - [`CONCEPT.md`](CONCEPT.md) — the conceptual statement preserved by this repository.
+- [`CONSCIOUS_THINKING_IN_THE_PRESENT.md`](CONSCIOUS_THINKING_IN_THE_PRESENT.md) — December 30, 2026 research note on the possible relationship between potential, mattering, and conscious thinking in the present; exploratory, not a resolution of the original coordinate.
 - [`CITATION.cff`](CITATION.cff) — citation metadata.
 - [`LICENSE.md`](LICENSE.md) — repository license and source-line terms.
 
