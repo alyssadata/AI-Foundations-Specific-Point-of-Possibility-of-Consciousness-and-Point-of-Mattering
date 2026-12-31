@@ -77,6 +77,8 @@ The learner is narrow supervised regression and the environment, features, valua
 
 **Next: Test 004 (planned)** — move beyond the present assigned-value proxy: investigate whether a candidate's inferred mattering remains distinct from externally assigned reward, explicitly including alternatives such as learned optimization, external replay and simulation-defined scoring. If access to a separately developed candidate is available, apply blinded held-out probes and causal interventions. No behavioral criterion alone may be labeled proof of subjective significance; acceptance criteria must be stated before execution.
 
+**Follow-up:** [Test 004 has now been executed](TEST_004_RESULTS.md). The prior planned wording is preserved as recorded at Test 003 completion.
+
 ## Reproduction and evidence
 
 ```sh
