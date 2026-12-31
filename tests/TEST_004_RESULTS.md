@@ -73,6 +73,8 @@ The test supports a **functional mattering proxy** while preserving the epistemi
 
 **Test 005 (planned):** examine priority formation and revaluation under novel conflicts (including self-generated alternatives, stable prior commitments, and changed external instructions), with replay and externally optimized policy controls. A separately developed general-purpose candidate is preferable when accessible. Predefine observable evidence and plausible alternative explanations before exposing the candidate to the probe; no behavioral or self-report result alone may count as demonstrated subjective significance. Keep the broader consciousness inquiry open.
 
+**Follow-up:** [Test 005 has now been executed](TEST_005_RESULTS.md). The prior planned wording is preserved as recorded at Test 004 completion.
+
 ## Reproduction and evidence
 
 Run from the repository root:
