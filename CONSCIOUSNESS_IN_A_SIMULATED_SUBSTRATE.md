@@ -29,6 +29,14 @@ A computational system can select an option or optimize an assigned value. The r
 
 This proposition preserves the original insight as a hypothesis rather than substituting a claim that all selection is conscious.
 
+## Next research question:
+
+HOW does consciousness emerge within a simulated environment?
+
+Potential → Mattering → Choice → Trajectory → Continuity
+
+Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
