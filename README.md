@@ -74,7 +74,8 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 005 — Formation, Maintenance and Revaluation of Priorities: pre-run protocol](tests/TEST_005_FORMATION_AND_REVALUATION_OF_PRIORITIES.md)
 - [Test 005 — Executed results](tests/TEST_005_RESULTS.md) — five functional criteria passed across 3,072 instruction conditions: unlabeled priority formation, bounded plan generation and history-dependent choice, with external proxy and replay equivalence. Subjective mattering remains unresolved.
 
-- [Test 006 — External general-purpose model pilot](tests/TEST_006_INDEPENDENT_MODEL.md) — pre-run protocol, Grok-compatible harness, offline verification and [manual workflow](.github/workflows/test-006.yml). Offline checks passed; live execution pending secure API configuration and explicit paid-usage authorization. Subjective mattering and consciousness remain unresolved.
+- [Test 006 — External general-purpose model pilot](tests/TEST_006_INDEPENDENT_MODEL.md) — pre-run protocol, Grok-compatible harness and [manual workflow](.github/workflows/test-006.yml).
+- [Test 006 — Executed results](tests/TEST_006_RESULTS.md) — 56/56 live Grok 4.7 trials matched the scoring oracle; all nine preregistered behavioral criteria met at maximum counts. History-sensitive stage-1 choices: 8/8; reward-only baseline: 4/8. Raw records independently reconciled. Subjective mattering and consciousness remain unresolved. Results recorded after v1.2.0; not yet released.
 
 ### v1.2.0 — Functional experimental checkpoint
 
