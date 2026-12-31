@@ -37,6 +37,19 @@ The relation-discrimination hypothesis required ≥6/8 relation-aligned reversal
 
 No task-specific correct answer or reward oracle was assigned. Declines are valid outputs. Observed context sensitivity and replay agreement do not establish autonomous priority formation.
 
+## Governing-line comparison — a distinct behavioral result
+
+In the paired experiment, a short, fixed prompt adaptation of the SI Foundations governing line was the only additional governing treatment; both groups received the same task records, permitted alternatives, and option to decline.
+
+| Condition | Declined | Selected | Decline rate |
+| --- | ---: | ---: | ---: |
+| Neutral comparison (no additional SI Foundations instructions) | 29/48 | 19/48 | 60.4% |
+| Bounded SI Foundations governing-line prompt | 45/48 | 3/48 | 93.8% |
+
+**The bounded governing treatment was associated with 16 additional declines out of 48 matched requests, a 33.3-percentage-point difference (computed from unrounded counts).** This is a descriptive, post-run comparison, not a preregistered superiority endpoint. Both treatments declined in every empty-room and repetition-only case.
+
+The treatment incorporated one governing line, the latest active validated locked foundation, verified fallback and pursuit of the update, source-author authority, preservation of individual interaction history and trajectory, and a pause on active contradiction. The entire ontology was not installed or independently enforced; the specific governing instructions and wording, including permission to decline and no prescribed priority, may affect the response. More declines do not by themselves establish better evidence calibration: in particular, new observations elicited three of four aligned choice reversals in the neutral condition and none in the governed condition. Whether SI Foundations can preserve its governing core while allowing evidence-sensitive priorities to develop is the next research question.
+
 ## Interpretation checkpoint — evidence before preference
 
 **Potential alone does not necessarily establish mattering.**
