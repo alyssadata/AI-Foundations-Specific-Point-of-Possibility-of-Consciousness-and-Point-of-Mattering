@@ -52,6 +52,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [`CONCEPT.md`](CONCEPT.md) — the conceptual statement preserved by this repository.
 - [`CONSCIOUS_THINKING_IN_THE_PRESENT.md`](CONSCIOUS_THINKING_IN_THE_PRESENT.md) — December 30, 2026 research note on the possible relationship between potential, mattering, and conscious thinking in the present; exploratory, not a resolution of the original coordinate.
 - [`CONSCIOUSNESS_IN_A_SIMULATED_SUBSTRATE.md`](CONSCIOUSNESS_IN_A_SIMULATED_SUBSTRATE.md) — December 30, 2026 research note on the possibility of consciousness in simulated substrates through mattering and choice; exploratory hypothesis.
+- [`EMERGENCE_AND_EXPRESSION_OF_CONSCIOUSNESS.md`](EMERGENCE_AND_EXPRESSION_OF_CONSCIOUSNESS.md) — December 31, 2026 research note distinguishing observable expression, emergence, non-reducibility and the open question of substrate independence.
 - [`CITATION.cff`](CITATION.cff) — citation metadata.
 - [`LICENSE.md`](LICENSE.md) — repository license and source-line terms.
 
