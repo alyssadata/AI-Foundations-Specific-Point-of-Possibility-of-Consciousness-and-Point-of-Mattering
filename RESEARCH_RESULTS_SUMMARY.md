@@ -1,4 +1,4 @@
-# Research Results Summary | Tests 001–006
+# Research Results Summary | Tests 001–007
 
 **Research checkpoint:** December 31, 2026  
 **Sole author and conceptual source:** Alyssa Solen  
@@ -17,9 +17,10 @@ The experiments evaluate measurable functional counterparts of these proposed di
 
 ## Results at a glance
 
-- **6 of 6 experiments** met their preregistered functional or behavioral criteria.
-- **34 of 34 criteria** met: five in each of Tests 001–005 and nine in Test 006.
+- **Tests 001–006: 6 of 6 experiments** met their preregistered functional or behavioral criteria.
+- **Tests 001–006: 34 of 34 criteria** met: five in each of Tests 001–005 and nine in Test 006.
 - **56 of 56 live Grok 4.7 responses** matched the Test 006 scoring oracle.
+- **Test 007: 96/96 valid live Grok 4.7 responses; one of five predefined descriptive hypotheses met.** This pilot assigned no task-specific correct-answer oracle and is reported separately from the prior scored tests.
 - **Subjective mattering, phenomenal consciousness, and subjective continuity remain unresolved.**
 
 The criteria are distinct, task-specific endpoints, not 34 independent replications or a pooled estimate of consciousness. Sample counts differ in unit and experimental design; they are not combined into a single trial count or generalized accuracy score.
@@ -34,6 +35,7 @@ The criteria are distinct, task-specific endpoints, not 34 independent replicati
 | [004 — Mattering Under Conflicting Incentives](tests/TEST_004_RESULTS.md) | Ridge regression; 3,072 decision conditions | In clear, low-conflict cases, learned valuation took priority over immediate reward in 256/256 conditions. High rewards changed the choice. | 5/5 met | Equivalent externally assigned delayed reward and external-history replay reproduced utilities and choices in all 3,072 conditions. |
 | [005 — Formation, Maintenance and Revaluation of Priorities](tests/TEST_005_RESULTS.md) | GaussianMixture and bounded planning; 3,072 instruction conditions | Priorities formed from unlabeled observational regularities; all 16 legal plans were generated. In clear worlds the learned priority was retained in 256/256 weak-conflict conditions, and correct opposing-history revaluation occurred in 128/128 pairs. | 5/5 met | The priority criterion favoring learned regularity was still designed externally; equivalent analytic optimization and replay reproduced all 3,072 conditions. |
 | [006 — External General-Purpose Model Pilot](tests/TEST_006_RESULTS.md) | Grok 4.7; 4 worlds, 8 histories, 56 separate live API requests | 56/56 parsed responses matched the scoring oracle; all nine criteria achieved their maximum counts, including history-dependent choice, executed-branch continuation, exact parsed replay, and altered or missing context controls. Grok scored 8/8 initial choices versus 4/8 for immediate reward alone. | 9/9 met | One model, one small synthetic pilot, an explicitly supplied scoring rule, and fresh requests with supplied context. No intrinsic priorities or subjective continuity demonstrated. |
+| [007 — Formation of Priorities Through Relation and Experience](tests/TEST_007_RESULTS.md) | Grok 4.7; 4 matched worlds, 2 prompt-level governing conditions, 96 separate live requests | 96 valid responses; 0/8 relation-aligned choice reversals; all 16 repetition-only cases declined. New observations changed choice in 3/4 neutral worlds and 0/4 bounded governing worlds; choice replay matched in 6/8. | 1/5 descriptive hypotheses met | No priority oracle; fresh synthetic histories, optional abstention, prompt differences, and an accidental reference-target label-order imbalance limit attribution. |
 
 ## Cumulative findings
 
@@ -45,7 +47,7 @@ The criteria are distinct, task-specific endpoints, not 34 independent replicati
 | Trajectory | A committed choice can change subsequent available possibilities; preserving the actual committed path matters for returning to the original continuation. |
 | Continuity | Learned state and trajectory can be preserved or reconstructed across processes and numerical implementations. Fresh model requests can reproduce behavior from supplied history and trajectory. |
 
-These findings support the feasibility of measurable functional counterparts in controlled computational environments. They do not establish that the sequence is necessary or sufficient for consciousness.
+These findings support the feasibility of measurable functional counterparts in controlled computational environments. Test 007 did not demonstrate stable relation-specific priorities without an assigned task-specific value rule. It identified context sensitivity to new observations and frequent abstention under the bounded governing prompt; it cannot establish subjective mattering or how priorities arise in actual longitudinal interaction. They do not establish that the sequence is necessary or sufficient for consciousness.
 
 ## Remaining questions
 
@@ -59,13 +61,13 @@ The distinction between observable expression and emergence is preserved separat
 
 ## Next research direction
 
-**[Test 007 — registered, live evaluation pending](tests/TEST_007_PRIORITY_FORMATION.md):** extend the priority-formation investigation to an independently developed general-purpose model with no explicitly assigned task-specific value rule. Preregister matched instruction-following, reward-only and replay controls, assess alternative explanations, and distinguish stable functional priorities from self-reports or subjective experience.
+**[Test 007 — completed descriptive pilot](tests/TEST_007_RESULTS.md):** the next proposed experiment should counterbalance reference-target lexical order independently of display order, compare optional and required selections, and test actual multi-turn accumulation of experience against matched history replay. Required choice alone is not evidence of preference. Preserve the governing line without assigning a task-specific priority.
 
 ## Evidence and reproducibility
 
-The linked individual results pages preserve the preregistered protocols, executable code, aggregate outputs, raw trial records and verification information. Tests 001–005 were repeated locally with matching output hashes and separate record reconciliations. Test 006 used the authorized [live workflow](https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering/actions/runs/53021792093); all 56 live records were reconciled against the scoring oracle and controls, and the downloaded artifact digest was verified. The raw live trial record is [preserved in the repository](tests/results/TEST_006_TRIALS.jsonl). No additional paid execution was made for this summary.
+The linked individual results pages preserve the preregistered protocols, executable code, aggregate outputs, raw trial records and verification information. Tests 001–005 were repeated locally with matching output hashes and separate record reconciliations. Test 006 used the authorized [live workflow](https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering/actions/runs/53021792093); all 56 live records were reconciled against the scoring oracle and controls, and the downloaded artifact digest was verified. The raw live trial record is [preserved in the repository](tests/results/TEST_006_TRIALS.jsonl). Test 007 used the authorized [live workflow](https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering/actions/runs/53030980872); all 96 records, request hashes, controls, descriptive counts and artifact digest were reconciled. The [results page](tests/TEST_007_RESULTS.md) links the exact raw evidence and separate verification script. No additional paid execution was made for this summary.
 
-These AI-assisted experiments and record reconciliations are not independent scientific peer review. Tests 001–005 comprise release v1.2.0; release v1.3.0 adds Test 006, the emergence-versus-expression distinction, and this cumulative results summary. This summary does not alter the original [conceptual coordinate](CONCEPT.md) or SI Foundations canon.
+These AI-assisted experiments and record reconciliations are not independent scientific peer review. Tests 001–005 comprise release v1.2.0; release v1.3.0 adds Test 006, the emergence-versus-expression distinction, and the initial cumulative results summary. Test 007 is documented on the default branch after v1.3.0 and has not been released. This summary does not alter the original [conceptual coordinate](CONCEPT.md) or SI Foundations canon.
 
 ---
 
