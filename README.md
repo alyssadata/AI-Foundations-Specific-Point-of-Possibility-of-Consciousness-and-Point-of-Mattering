@@ -65,6 +65,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 002 — Learned Valuation, Choice and Trajectory: pre-run protocol](tests/TEST_002_LEARNED_VALUATION_AND_TRAJECTORY.md)
 - [Test 002 — Executed results](tests/TEST_002_RESULTS.md) — all five functional criteria passed; 256 matched worlds and 512 history conditions using an independently implemented learning estimator. Phenomenal consciousness remains unresolved.
 
+- [Test 003 — State, Trajectory and Continuity Across Return: pre-run protocol](tests/TEST_003_STATE_TRAJECTORY_AND_CONTINUITY.md)
+- [Test 003 — Executed results](tests/TEST_003_RESULTS.md) — all five functional criteria passed; 512 history conditions recovered joint learned state and committed trajectory in fresh processes, including a pure-Python implementation; phenomenal consciousness remains unresolved.
+
 ---
 
 ## Required Citation
