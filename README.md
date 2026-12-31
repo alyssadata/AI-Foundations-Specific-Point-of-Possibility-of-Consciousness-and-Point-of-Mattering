@@ -68,6 +68,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 003 — State, Trajectory and Continuity Across Return: pre-run protocol](tests/TEST_003_STATE_TRAJECTORY_AND_CONTINUITY.md)
 - [Test 003 — Executed results](tests/TEST_003_RESULTS.md) — all five functional criteria passed; 512 history conditions recovered joint learned state and committed trajectory in fresh processes, including a pure-Python implementation; phenomenal consciousness remains unresolved.
 
+- [Test 004 — Mattering Under Conflicting Incentives: pre-run protocol](tests/TEST_004_MATTERING_UNDER_CONFLICTING_INCENTIVES.md)
+- [Test 004 — Executed results](tests/TEST_004_RESULTS.md) — five functional criteria passed in 3,072 decision conditions. Learned valuation resisted small immediate rewards, but assigned delayed reward and history replay reproduced behavior; subjective mattering remains unresolved.
+
 ---
 
 ## Required Citation
