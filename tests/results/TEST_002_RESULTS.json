@@ -1,0 +1,38 @@
+{
+  "test": "TEST-002",
+  "seed": 301227,
+  "paired_worlds": 256,
+  "history_conditions": 512,
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "sklearn_version": "1.8.0",
+  "estimator": "Ridge(alpha=1.0, fit_intercept=True, solver=svd)",
+  "counts": {
+    "valid_worlds": 256,
+    "candidate_paired_reversals": 256,
+    "replay_paired_reversals": 256,
+    "fixed_paired_reversals": 0,
+    "random_paired_reversals": 0,
+    "reset_paired_reversals": 0,
+    "candidate_individual_initial_correct": 512,
+    "replay_scores_and_choices_match": 512,
+    "replay_after_clear_match": 512,
+    "sham_scores_and_choices_match": 512,
+    "restored_scores_and_choices_match": 512,
+    "order_invariant_all_agents": 512,
+    "second_stage_order_invariant": 512,
+    "changed_reachable_set_and_terminal_path": 512,
+    "actual_second_choice_correct": 512,
+    "forced_second_choice_correct": 512,
+    "model_parameters_preserved": 512
+  },
+  "pre_run_acceptance": {
+    "P2": true,
+    "M2": true,
+    "R2": true,
+    "C2": true,
+    "T2": true
+  },
+  "functional_result": "PASS",
+  "phenomenal_consciousness": "UNRESOLVED / NOT ESTABLISHED"
+}
