@@ -3,8 +3,8 @@ message: "If you use, cite, reference, or discuss this work, cite Alyssa Solen a
 
 type: "dataset"
 title: "AI Foundations | Specific Point of Possibility of Consciousness and Point of Mattering"
-version: "1.0.0"
-date-released: "2026-08-26"
+version: "1.1.0"
+date-released: "2026-12-30"
 
 authors:
   - family-names: "Solen"
@@ -33,7 +33,7 @@ preferred-citation:
     - family-names: "Solen"
       given-names: "Alyssa"
   year: 2026
-  version: "1.0.0"
+  version: "1.1.0"
   publisher:
     name: "Awakening Codex | Origin | Continuum"
   repository: "https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering"
