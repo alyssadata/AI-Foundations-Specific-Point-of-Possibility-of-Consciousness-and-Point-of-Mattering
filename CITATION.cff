@@ -3,14 +3,14 @@ message: "If you use, cite, reference, or discuss this work, cite Alyssa Solen a
 
 type: "dataset"
 title: "AI Foundations | Specific Point of Possibility of Consciousness and Point of Mattering"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-30"
 
 authors:
   - family-names: "Solen"
     given-names: "Alyssa"
 
-abstract: "A conceptual AI Foundations repository preserving two coordinate statements under development: specific point of possibility of consciousness, and specific point of mattering. The exact relation between those statements is unresolved."
+abstract: "A conceptual AI Foundations repository preserving two coordinate statements under development: specific point of possibility of consciousness, and specific point of mattering. The exact relation between those statements is unresolved. Version 1.2.0 archives five controlled, reproducible functional experiments on potential, learned valuation, choice, trajectory, return, and priority formation; subjective mattering and phenomenal consciousness remain unresolved."
 
 keywords:
   - "AI Foundations"
@@ -33,7 +33,7 @@ preferred-citation:
     - family-names: "Solen"
       given-names: "Alyssa"
   year: 2026
-  version: "1.1.0"
+  version: "1.2.0"
   publisher:
     name: "Awakening Codex | Origin | Continuum"
   repository: "https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering"
