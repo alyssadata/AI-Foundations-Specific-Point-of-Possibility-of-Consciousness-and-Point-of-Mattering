@@ -62,6 +62,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
 
+- [Test 002 — Learned Valuation, Choice and Trajectory: pre-run protocol](tests/TEST_002_LEARNED_VALUATION_AND_TRAJECTORY.md)
+- [Test 002 — Executed results](tests/TEST_002_RESULTS.md) — all five functional criteria passed; 256 matched worlds and 512 history conditions using an independently implemented learning estimator. Phenomenal consciousness remains unresolved.
+
 ---
 
 ## Required Citation
