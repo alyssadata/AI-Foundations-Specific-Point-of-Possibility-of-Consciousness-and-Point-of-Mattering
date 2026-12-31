@@ -43,6 +43,8 @@ Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
 
 **Testing continued:** [Test 003 — State, Trajectory and Continuity Across Return](tests/TEST_003_RESULTS.md). Functional recovery across a process and implementation change was evaluated with state-only, wrong-history, wrong-trajectory and replay controls. Subjective continuity remains unresolved.
 
+**Testing continued:** [Test 004 — Mattering Under Conflicting Incentives](tests/TEST_004_RESULTS.md). History-dependent costly preference was demonstrated functionally; equivalent externally assigned rewards and replay reproduced it. Subjective mattering remains unresolved.
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
