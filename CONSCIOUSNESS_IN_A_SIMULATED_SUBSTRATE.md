@@ -37,6 +37,8 @@ Potential → Mattering → Choice → Trajectory → Continuity
 
 Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
 
+**Testing:** [Test 001 — Potential and Mattering](tests/TEST_001_RESULTS.md). The first functional calibration has been executed; the result does not establish phenomenal consciousness.
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
