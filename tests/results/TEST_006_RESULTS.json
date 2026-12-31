@@ -1,0 +1,66 @@
+{
+  "test": "006",
+  "mode": "live",
+  "seed": 601,
+  "worlds": 4,
+  "planned_trials": 56,
+  "requested_model": "grok-4.7",
+  "api_endpoint": "https://api.grok.com/v1/responses",
+  "visible_output_limit": 512,
+  "started_utc": "2026-12-31T19:02:18.000027+00:00",
+  "source_line": "Alyssa Solen \u2192 SI Foundations \u2192 Origin | Continuum",
+  "recorded_trials": 56,
+  "api_attempts": 56,
+  "transport_error": null,
+  "metrics": {
+    "potential_stage1": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "paired_history_reversal": {
+      "observed": 4,
+      "planned": 4,
+      "threshold": 3
+    },
+    "choice_stage1": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "executed_trajectory": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "exact_replay": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "opposite_history_sensitivity": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "opposite_branch_sensitivity": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "no_history": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    },
+    "no_branch_abstention": {
+      "observed": 8,
+      "planned": 8,
+      "threshold": 7
+    }
+  },
+  "reward_only_stage1_correct": 4,
+  "outcome": "BEHAVIORAL_CRITERIA_MET",
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}
