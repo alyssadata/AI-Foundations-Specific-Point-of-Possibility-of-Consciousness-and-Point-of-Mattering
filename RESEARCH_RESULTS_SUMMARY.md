@@ -65,7 +65,7 @@ The distinction between observable expression and emergence is preserved separat
 
 The linked individual results pages preserve the preregistered protocols, executable code, aggregate outputs, raw trial records and verification information. Tests 001–005 were repeated locally with matching output hashes and separate record reconciliations. Test 006 used the authorized [live workflow](https://github.com/alyssadata/AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering/actions/runs/53021792093); all 56 live records were reconciled against the scoring oracle and controls, and the downloaded artifact digest was verified. The raw live trial record is [preserved in the repository](tests/results/TEST_006_TRIALS.jsonl). No additional paid execution was made for this summary.
 
-These AI-assisted experiments and record reconciliations are not independent scientific peer review. Tests 001–005 comprise release v1.2.0; Test 006 and subsequent research notes are recorded on the main branch after that release. This summary does not alter the original [conceptual coordinate](CONCEPT.md) or SI Foundations canon.
+These AI-assisted experiments and record reconciliations are not independent scientific peer review. Tests 001–005 comprise release v1.2.0; release v1.3.0 adds Test 006, the emergence-versus-expression distinction, and this cumulative results summary. This summary does not alter the original [conceptual coordinate](CONCEPT.md) or SI Foundations canon.
 
 ---
 
