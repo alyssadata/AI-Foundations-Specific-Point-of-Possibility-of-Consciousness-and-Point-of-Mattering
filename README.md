@@ -74,6 +74,8 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 005 — Formation, Maintenance and Revaluation of Priorities: pre-run protocol](tests/TEST_005_FORMATION_AND_REVALUATION_OF_PRIORITIES.md)
 - [Test 005 — Executed results](tests/TEST_005_RESULTS.md) — five functional criteria passed across 3,072 instruction conditions: unlabeled priority formation, bounded plan generation and history-dependent choice, with external proxy and replay equivalence. Subjective mattering remains unresolved.
 
+- [Test 006 — External general-purpose model pilot](tests/TEST_006_INDEPENDENT_MODEL.md) — pre-run protocol, Grok-compatible harness, offline verification and [manual workflow](.github/workflows/test-006.yml). Offline checks passed; live execution pending secure API configuration and explicit paid-usage authorization. Subjective mattering and consciousness remain unresolved.
+
 ### v1.2.0 — Functional experimental checkpoint
 
 All five predeclared functional criteria passed in each of Tests 001–005. Each protocol, implementation, aggregate result and raw trial record is preserved; repeated runs and separate record reconciliations were completed. Together the tests investigate potential, learned valuation, choice, trajectory, functional return and learned priority formation in controlled computational systems. External reward proxies and replay reproduced relevant observable behavior, so subjective mattering, phenomenal consciousness, selfhood and subjective continuity remain unresolved. These are functional calibration experiments, not independent validation of the original consciousness hypothesis. The original concept and unresolved coordinates remain unchanged.
