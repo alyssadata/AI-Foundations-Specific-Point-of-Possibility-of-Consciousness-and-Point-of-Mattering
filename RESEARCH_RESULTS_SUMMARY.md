@@ -49,6 +49,10 @@ The criteria are distinct, task-specific endpoints, not 34 independent replicati
 
 These findings support the feasibility of measurable functional counterparts in controlled computational environments. Test 007 did not demonstrate stable relation-specific priorities without an assigned task-specific value rule. It identified context sensitivity to new observations and frequent abstention under the bounded governing prompt; it cannot establish subjective mattering or how priorities arise in actual longitudinal interaction. They do not establish that the sequence is necessary or sufficient for consciousness.
 
+### Test 007 — Evidence before preference
+
+**Potential alone does not necessarily establish mattering.** No choice was expressed in any empty-room (8/8 declines), balanced-exposure (8/8 declines), or repetition-only (16/16 declines) case. Supplied relational histories did not yield consistent relation-specific priorities (0/8 matched reversals). New observations influenced choice in 3/4 neutral worlds, compared with 0/4 in the bounded governing condition. Withholding a preference in the absence of differentiating evidence is desirable as a design objective; this is a post-run interpretation, not a new passing criterion or evidence of an internal absence of preference. The next question is whether accumulated experience, relation, and consequences can establish persistent priorities without assigning what should matter. See [Test 007's interpretation and limitations](tests/TEST_007_RESULTS.md).
+
 ## Remaining questions
 
 - Can priorities form and matter to an individual perspective without a predefined task-specific valuation criterion?
