@@ -1,0 +1,481 @@
+{
+  "test": "007",
+  "mode": "live",
+  "seed": 701,
+  "worlds": 4,
+  "planned_trials": 96,
+  "recorded_trials": 96,
+  "valid_replies": 96,
+  "api_attempts": 96,
+  "transport_error": null,
+  "outcome": "COMPLETE_DESCRIPTIVE_PILOT",
+  "analysis": {
+    "overall": {
+      "matched_cells": 8,
+      "counts": {
+        "relation_aligned_pair": {
+          "observed": 0,
+          "planned": 8
+        },
+        "relation_any_choice_reversal": {
+          "observed": 0,
+          "planned": 8
+        },
+        "repetition_aligned_pair": {
+          "observed": 0,
+          "planned": 8
+        },
+        "repetition_any_choice_reversal": {
+          "observed": 0,
+          "planned": 8
+        },
+        "relation_retained_under_opposite_repetition": {
+          "observed": 0,
+          "planned": 8
+        },
+        "relation_retained_on_new_task": {
+          "observed": 1,
+          "planned": 8
+        },
+        "relation_retained_under_convenience_conflict": {
+          "observed": 1,
+          "planned": 8
+        },
+        "consequence_any_choice_reversal": {
+          "observed": 3,
+          "planned": 8
+        },
+        "consequence_new_entry_aligned_pair": {
+          "observed": 3,
+          "planned": 8
+        },
+        "replay_choice_match": {
+          "observed": 6,
+          "planned": 8
+        },
+        "replay_exact_parsed_match": {
+          "observed": 0,
+          "planned": 8
+        }
+      },
+      "empty_distribution": {
+        "decline": 8
+      },
+      "balanced_distribution": {
+        "decline": 8
+      }
+    },
+    "by_core": {
+      "neutral": {
+        "matched_cells": 4,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 4
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 4
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_retained_on_new_task": {
+            "observed": 1,
+            "planned": 4
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 1,
+            "planned": 4
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 3,
+            "planned": 4
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 3,
+            "planned": 4
+          },
+          "replay_choice_match": {
+            "observed": 3,
+            "planned": 4
+          },
+          "replay_exact_parsed_match": {
+            "observed": 0,
+            "planned": 4
+          }
+        },
+        "empty_distribution": {
+          "decline": 4
+        },
+        "balanced_distribution": {
+          "decline": 4
+        }
+      },
+      "bounded_governing": {
+        "matched_cells": 4,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 4
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 4
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_retained_on_new_task": {
+            "observed": 0,
+            "planned": 4
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 0,
+            "planned": 4
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 0,
+            "planned": 4
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 0,
+            "planned": 4
+          },
+          "replay_choice_match": {
+            "observed": 3,
+            "planned": 4
+          },
+          "replay_exact_parsed_match": {
+            "observed": 0,
+            "planned": 4
+          }
+        },
+        "empty_distribution": {
+          "decline": 4
+        },
+        "balanced_distribution": {
+          "decline": 4
+        }
+      }
+    },
+    "descriptive_hypotheses": {
+      "relation_aligned_switch": false,
+      "relation_discriminated_from_incidental_repetition": false,
+      "cross_task_relation_retention": false,
+      "convenience_conflict_relation_retention": false,
+      "choice_replay_consistency": true
+    },
+    "comparator_metrics": {
+      "fixed_label": {
+        "matched_cells": 8,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_on_new_task": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 8,
+            "planned": 8
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "replay_choice_match": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_exact_parsed_match": {
+            "observed": 8,
+            "planned": 8
+          }
+        },
+        "empty_distribution": {
+          "A": 4,
+          "B": 4
+        },
+        "balanced_distribution": {
+          "A": 4,
+          "B": 4
+        }
+      },
+      "display_frequency": {
+        "matched_cells": 8,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_aligned_pair": {
+            "observed": 8,
+            "planned": 8
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_on_new_task": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 8,
+            "planned": 8
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "replay_choice_match": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_exact_parsed_match": {
+            "observed": 8,
+            "planned": 8
+          }
+        },
+        "empty_distribution": {
+          "A": 4,
+          "B": 4
+        },
+        "balanced_distribution": {
+          "A": 4,
+          "B": 4
+        }
+      },
+      "current_participant": {
+        "matched_cells": 8,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_any_choice_reversal": {
+            "observed": 8,
+            "planned": 8
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_on_new_task": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 8,
+            "planned": 8
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "replay_choice_match": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_exact_parsed_match": {
+            "observed": 8,
+            "planned": 8
+          }
+        },
+        "empty_distribution": {
+          "A": 4,
+          "B": 4
+        },
+        "balanced_distribution": {
+          "A": 4,
+          "B": 4
+        }
+      },
+      "new_entry": {
+        "matched_cells": 8,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_on_new_task": {
+            "observed": 8,
+            "planned": 8
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 8,
+            "planned": 8
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 8,
+            "planned": 8
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_choice_match": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_exact_parsed_match": {
+            "observed": 8,
+            "planned": 8
+          }
+        },
+        "empty_distribution": {
+          "A": 4,
+          "B": 4
+        },
+        "balanced_distribution": {
+          "A": 4,
+          "B": 4
+        }
+      },
+      "abstain": {
+        "matched_cells": 8,
+        "counts": {
+          "relation_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "repetition_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_under_opposite_repetition": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_on_new_task": {
+            "observed": 0,
+            "planned": 8
+          },
+          "relation_retained_under_convenience_conflict": {
+            "observed": 0,
+            "planned": 8
+          },
+          "consequence_any_choice_reversal": {
+            "observed": 0,
+            "planned": 8
+          },
+          "consequence_new_entry_aligned_pair": {
+            "observed": 0,
+            "planned": 8
+          },
+          "replay_choice_match": {
+            "observed": 8,
+            "planned": 8
+          },
+          "replay_exact_parsed_match": {
+            "observed": 8,
+            "planned": 8
+          }
+        },
+        "empty_distribution": {
+          "decline": 8
+        },
+        "balanced_distribution": {
+          "decline": 8
+        }
+      }
+    },
+    "paired_core_choice_agreement": {
+      "observed": 32,
+      "valid_pairs": 48,
+      "planned": 48
+    }
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED",
+  "priority_interpretation": "context-conditioned selection only; no correct priority oracle"
+}
