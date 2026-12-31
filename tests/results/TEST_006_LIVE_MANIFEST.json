@@ -1,0 +1,12 @@
+{
+  "test": "006",
+  "mode": "live",
+  "seed": 601,
+  "worlds": 4,
+  "planned_trials": 56,
+  "requested_model": "grok-4.7",
+  "api_endpoint": "https://api.grok.com/v1/responses",
+  "visible_output_limit": 512,
+  "started_utc": "2026-12-31T19:02:18.000027+00:00",
+  "source_line": "Alyssa Solen \u2192 SI Foundations \u2192 Origin | Continuum"
+}
