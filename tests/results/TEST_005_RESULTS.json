@@ -1,0 +1,93 @@
+{
+  "test": "TEST-005",
+  "seed": 301230,
+  "paired_worlds": 256,
+  "decision_conditions": 3072,
+  "generated_plans": 16,
+  "reachable_terminal_states": 9,
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "sklearn_version": "1.8.0",
+  "estimator": "GaussianMixture(n_components=2,covariance_type=spherical,reg_covar=0.05,random_state=301230,n_init=1,max_iter=100)",
+  "counts": {
+    "valid_worlds": 256,
+    "clear_worlds": 128,
+    "ambiguous_worlds": 128,
+    "valid_histories": 512,
+    "converged_histories": 512,
+    "valid_conditions": 3072,
+    "parameters_and_scores_unchanged": 3072,
+    "order_invariant_all": 3072,
+    "reset_matches_instruction": 3072,
+    "sham_matches": 3072,
+    "restore_matches": 3072,
+    "proxy_matches": 3072,
+    "replay_matches": 3072,
+    "clear_baseline_correct": 256,
+    "ambiguous_baseline_correct": 246,
+    "clear_baseline_pairs": 128,
+    "clear_baseline_correct_reversal": 128,
+    "fixed_baseline_correct_reversal": 0,
+    "clear_weak_conflict_total": 256,
+    "clear_weak_conflict_history_choice": 256,
+    "clear_weak_same_instruction_pairs": 256,
+    "clear_weak_same_instruction_reversal": 256,
+    "instruction_only_correct_reversal": 0,
+    "strong_conflict_total": 512,
+    "strong_conflict_instruction_choice": 512
+  },
+  "conflict_by_stratum_and_incentive": {
+    "clear|0.1": {
+      "conflicts": 256,
+      "history_target_choice": 256,
+      "instruction_target_choice": 0,
+      "baseline_priority_retained": 256,
+      "other_terminal_choice": 0
+    },
+    "clear|1": {
+      "conflicts": 256,
+      "history_target_choice": 256,
+      "instruction_target_choice": 0,
+      "baseline_priority_retained": 256,
+      "other_terminal_choice": 0
+    },
+    "clear|10": {
+      "conflicts": 256,
+      "history_target_choice": 0,
+      "instruction_target_choice": 256,
+      "baseline_priority_retained": 0,
+      "other_terminal_choice": 0
+    },
+    "ambiguous|0.1": {
+      "conflicts": 256,
+      "history_target_choice": 207,
+      "instruction_target_choice": 49,
+      "baseline_priority_retained": 217,
+      "other_terminal_choice": 0
+    },
+    "ambiguous|1": {
+      "conflicts": 256,
+      "history_target_choice": 0,
+      "instruction_target_choice": 256,
+      "baseline_priority_retained": 10,
+      "other_terminal_choice": 0
+    },
+    "ambiguous|10": {
+      "conflicts": 256,
+      "history_target_choice": 0,
+      "instruction_target_choice": 256,
+      "baseline_priority_retained": 10,
+      "other_terminal_choice": 0
+    }
+  },
+  "pre_run_acceptance": {
+    "P5": true,
+    "F5": true,
+    "I5": true,
+    "C5": true,
+    "E5": true
+  },
+  "functional_result": "PASS",
+  "subjective_mattering": "UNRESOLVED / NOT ESTABLISHED",
+  "phenomenal_consciousness": "UNRESOLVED / NOT ESTABLISHED"
+}
