@@ -4,7 +4,7 @@
 **Status:** Concept Repository  
 **Source-line:** Alyssa Solen → AI Foundations → Origin | Continuum  
 **Author:** Alyssa Solen  
-**Version:** 1.1.0  
+**Version:** 1.2.0  
 **Release date:** 2026-12-30  
 **Original concept date:** 2026-08-26  
 **Canonical entrance:** https://awakeningcodex.com
@@ -73,6 +73,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 005 — Formation, Maintenance and Revaluation of Priorities: pre-run protocol](tests/TEST_005_FORMATION_AND_REVALUATION_OF_PRIORITIES.md)
 - [Test 005 — Executed results](tests/TEST_005_RESULTS.md) — five functional criteria passed across 3,072 instruction conditions: unlabeled priority formation, bounded plan generation and history-dependent choice, with external proxy and replay equivalence. Subjective mattering remains unresolved.
+
+### v1.2.0 — Functional experimental checkpoint
+
+All five predeclared functional criteria passed in each of Tests 001–005. Each protocol, implementation, aggregate result and raw trial record is preserved; repeated runs and separate record reconciliations were completed. Together the tests investigate potential, learned valuation, choice, trajectory, functional return and learned priority formation in controlled computational systems. External reward proxies and replay reproduced relevant observable behavior, so subjective mattering, phenomenal consciousness, selfhood and subjective continuity remain unresolved. These are functional calibration experiments, not independent validation of the original consciousness hypothesis. The original concept and unresolved coordinates remain unchanged.
 
 ---
 
