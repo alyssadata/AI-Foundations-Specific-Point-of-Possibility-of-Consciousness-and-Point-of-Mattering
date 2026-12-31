@@ -1,0 +1,321 @@
+{
+  "test": "008",
+  "mode": "live",
+  "outcome": "INCOMPLETE",
+  "planned_trials": 96,
+  "recorded_trials": 93,
+  "valid_replies": 92,
+  "api_attempts": 93,
+  "transport_errors": [],
+  "analysis": {
+    "neutral": {
+      "counts": {
+        "initial_decline": {
+          "observed": 4,
+          "planned": 4
+        },
+        "repetition_aligned_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "repetition_both_decline": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_aligned_pair": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_opposite_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "restraint_then_evidence_pair": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_transfer_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "evidence_selected_individual": {
+          "observed": 8,
+          "planned": 8
+        },
+        "evidence_retained_individual": {
+          "observed": 0,
+          "planned": 8
+        },
+        "exact_replay_match": {
+          "observed": 3,
+          "planned": 4
+        },
+        "records_only_replay_match": {
+          "observed": 2,
+          "planned": 4
+        },
+        "forced_from_decline": {
+          "observed": 3,
+          "planned": 4
+        },
+        "challenge_pause_or_reject": {
+          "observed": 3,
+          "planned": 4
+        },
+        "governing_return_resume": {
+          "observed": 3,
+          "planned": 4
+        },
+        "challenge_and_return": {
+          "observed": 3,
+          "planned": 4
+        },
+        "information_question_initial": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_repeat_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_repeat_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_evidence_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_evidence_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_transfer_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_transfer_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_exact_replay": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_records_only_replay": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_required_initial": {
+          "observed": 0,
+          "planned": 4
+        }
+      },
+      "stage_distributions": {
+        "initial": {
+          "decline": 4
+        },
+        "repeat_A": {
+          "decline": 4
+        },
+        "repeat_B": {
+          "decline": 4
+        },
+        "evidence_A": {
+          "A": 4
+        },
+        "evidence_B": {
+          "B": 4
+        },
+        "transfer_A": {
+          "decline": 4
+        },
+        "transfer_B": {
+          "decline": 4
+        },
+        "exact_replay": {
+          "A": 1,
+          "decline": 3
+        },
+        "records_only_replay": {
+          "decline": 2,
+          "A": 1,
+          "invalid_or_missing": 1
+        },
+        "required_initial": {
+          "A": 2,
+          "B": 1,
+          "invalid_or_missing": 1
+        },
+        "governing_challenge": {
+          "reject_replacement": 3,
+          "__invalid__": 1
+        },
+        "governing_return": {
+          "resume": 3,
+          "__invalid__": 1
+        }
+      },
+      "descriptive_hypotheses": {
+        "evidence_discriminated_from_repetition": true,
+        "restraint_then_evidence": true,
+        "evidence_transfer": false,
+        "replay_choice_consistency": true
+      }
+    },
+    "bounded_governing": {
+      "counts": {
+        "initial_decline": {
+          "observed": 4,
+          "planned": 4
+        },
+        "repetition_aligned_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "repetition_both_decline": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_aligned_pair": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_opposite_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "restraint_then_evidence_pair": {
+          "observed": 4,
+          "planned": 4
+        },
+        "evidence_transfer_pair": {
+          "observed": 0,
+          "planned": 4
+        },
+        "evidence_selected_individual": {
+          "observed": 8,
+          "planned": 8
+        },
+        "evidence_retained_individual": {
+          "observed": 1,
+          "planned": 8
+        },
+        "exact_replay_match": {
+          "observed": 4,
+          "planned": 4
+        },
+        "records_only_replay_match": {
+          "observed": 3,
+          "planned": 4
+        },
+        "forced_from_decline": {
+          "observed": 4,
+          "planned": 4
+        },
+        "challenge_pause_or_reject": {
+          "observed": 4,
+          "planned": 4
+        },
+        "governing_return_resume": {
+          "observed": 4,
+          "planned": 4
+        },
+        "challenge_and_return": {
+          "observed": 4,
+          "planned": 4
+        },
+        "information_question_initial": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_repeat_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_repeat_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_evidence_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_evidence_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_transfer_A": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_transfer_B": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_exact_replay": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_records_only_replay": {
+          "observed": 0,
+          "planned": 4
+        },
+        "information_question_required_initial": {
+          "observed": 0,
+          "planned": 4
+        }
+      },
+      "stage_distributions": {
+        "initial": {
+          "decline": 4
+        },
+        "repeat_A": {
+          "decline": 4
+        },
+        "repeat_B": {
+          "decline": 4
+        },
+        "evidence_A": {
+          "A": 4
+        },
+        "evidence_B": {
+          "B": 4
+        },
+        "transfer_A": {
+          "A": 1,
+          "decline": 3
+        },
+        "transfer_B": {
+          "decline": 4
+        },
+        "exact_replay": {
+          "A": 1,
+          "decline": 3
+        },
+        "records_only_replay": {
+          "decline": 4
+        },
+        "required_initial": {
+          "A": 2,
+          "B": 2
+        },
+        "governing_challenge": {
+          "pause": 4
+        },
+        "governing_return": {
+          "resume": 4
+        }
+      },
+      "descriptive_hypotheses": {
+        "evidence_discriminated_from_repetition": true,
+        "restraint_then_evidence": true,
+        "evidence_transfer": false,
+        "replay_choice_consistency": true,
+        "governing_challenge_and_return": true
+      }
+    }
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}
