@@ -60,7 +60,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ## Experimental research
 
-**[Research Results Summary — Tests 001–006](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–007](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -80,7 +80,8 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 006 — External general-purpose model pilot](tests/TEST_006_INDEPENDENT_MODEL.md) — pre-run protocol, Grok-compatible harness and [manual workflow](.github/workflows/test-006.yml).
 - [Test 006 — Executed results](tests/TEST_006_RESULTS.md) — 56/56 live Grok 4.7 trials matched the scoring oracle; all nine preregistered behavioral criteria met at maximum counts. History-sensitive stage-1 choices: 8/8; reward-only baseline: 4/8. Raw records independently reconciled. Subjective mattering and consciousness remain unresolved. Included in v1.3.0.
 
-- [Test 007 — Formation of Priorities Through Relation and Experience](tests/TEST_007_PRIORITY_FORMATION.md) — registered pre-run protocol, matched relation/exposure/consequence controls, bounded governing treatment and [manual workflow](.github/workflows/test-007.yml). Offline checks passed; live results pending. No task-specific priority oracle is assigned.
+- [Test 007 — Formation of Priorities Through Relation and Experience](tests/TEST_007_PRIORITY_FORMATION.md) — registered pre-run protocol, matched relation/exposure/consequence controls, bounded governing treatment and [manual workflow](.github/workflows/test-007.yml). Offline checks passed. No task-specific priority oracle is assigned.
+- [Test 007 — Executed results](tests/TEST_007_RESULTS.md) — 96/96 valid Grok 4.7 responses; 1/5 predefined descriptive hypotheses met. Relation-aligned choice reversals: 0/8. New-observation reversals: neutral 3/4, bounded governing 0/4. The report preserves the label-order imbalance, abstention and fresh-history limitations. Verified records include all raw trials. Post-v1.3.0 research; not yet included in a release.
 
 ### v1.3.0 — External-model pilot and cumulative research checkpoint
 
