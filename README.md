@@ -71,6 +71,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 - [Test 004 — Mattering Under Conflicting Incentives: pre-run protocol](tests/TEST_004_MATTERING_UNDER_CONFLICTING_INCENTIVES.md)
 - [Test 004 — Executed results](tests/TEST_004_RESULTS.md) — five functional criteria passed in 3,072 decision conditions. Learned valuation resisted small immediate rewards, but assigned delayed reward and history replay reproduced behavior; subjective mattering remains unresolved.
 
+- [Test 005 — Formation, Maintenance and Revaluation of Priorities: pre-run protocol](tests/TEST_005_FORMATION_AND_REVALUATION_OF_PRIORITIES.md)
+- [Test 005 — Executed results](tests/TEST_005_RESULTS.md) — five functional criteria passed across 3,072 instruction conditions: unlabeled priority formation, bounded plan generation and history-dependent choice, with external proxy and replay equivalence. Subjective mattering remains unresolved.
+
 ---
 
 ## Required Citation
