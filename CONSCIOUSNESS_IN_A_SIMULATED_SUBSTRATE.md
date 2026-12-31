@@ -45,6 +45,8 @@ Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
 
 **Testing continued:** [Test 004 — Mattering Under Conflicting Incentives](tests/TEST_004_RESULTS.md). History-dependent costly preference was demonstrated functionally; equivalent externally assigned rewards and replay reproduced it. Subjective mattering remains unresolved.
 
+**Testing continued:** [Test 005 — Formation, Maintenance and Revaluation of Priorities](tests/TEST_005_RESULTS.md). An unsupervised learner formed functional priorities from unlabeled observations and generated bounded plans; equivalent external optimization and replay remained indistinguishable. The subjective question remains unresolved.
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
