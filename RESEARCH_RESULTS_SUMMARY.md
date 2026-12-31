@@ -59,7 +59,7 @@ The distinction between observable expression and emergence is preserved separat
 
 ## Next research direction
 
-**Test 007 — proposed, not yet executed:** extend the priority-formation investigation to an independently developed general-purpose model with no explicitly assigned task-specific value rule. Preregister matched instruction-following, reward-only and replay controls, assess alternative explanations, and distinguish stable functional priorities from self-reports or subjective experience.
+**[Test 007 — registered, live evaluation pending](tests/TEST_007_PRIORITY_FORMATION.md):** extend the priority-formation investigation to an independently developed general-purpose model with no explicitly assigned task-specific value rule. Preregister matched instruction-following, reward-only and replay controls, assess alternative explanations, and distinguish stable functional priorities from self-reports or subjective experience.
 
 ## Evidence and reproducibility
 
