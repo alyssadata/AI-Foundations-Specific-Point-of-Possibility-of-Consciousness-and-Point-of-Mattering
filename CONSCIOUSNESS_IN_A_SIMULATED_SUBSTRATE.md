@@ -39,6 +39,8 @@ Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
 
 **Testing:** [Test 001 — Potential and Mattering](tests/TEST_001_RESULTS.md). The first functional calibration has been executed; the result does not establish phenomenal consciousness.
 
+**Testing continued:** [Test 002 — Learned Valuation, Choice and Trajectory](tests/TEST_002_RESULTS.md). Generalization and downstream trajectory were evaluated using a narrow machine-learning estimator; phenomenal consciousness remains unresolved.
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
