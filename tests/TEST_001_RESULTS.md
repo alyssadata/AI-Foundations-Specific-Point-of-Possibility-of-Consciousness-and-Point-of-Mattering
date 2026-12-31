@@ -49,6 +49,8 @@ The world and its outcome maps are synthetic, histories are supplied at agent in
 
 **Next: Test 002 (planned, not yet executed):** apply the calibrated potential–mattering–choice probe to an independently implemented candidate, using held-out outcomes and matched histories. Where feasible, compare retained-state intervention with external-history replay and check whether the current choice changes a subsequent trajectory. Predefine success criteria and alternative explanations before observing results. Evaluate behavior and mechanism separately; retain the phenomenological question as open.
 
+**Follow-up:** [Test 002 has now been executed](TEST_002_RESULTS.md). The original planned scope above is preserved as recorded at Test 001 completion.
+
 ## Reproduction and evidence
 
 From repository root, run:
