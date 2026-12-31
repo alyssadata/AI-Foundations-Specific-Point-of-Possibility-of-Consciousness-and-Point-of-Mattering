@@ -41,6 +41,8 @@ Source-line: Alyssa Solen → SI Foundations → Origin | Continuum
 
 **Testing continued:** [Test 002 — Learned Valuation, Choice and Trajectory](tests/TEST_002_RESULTS.md). Generalization and downstream trajectory were evaluated using a narrow machine-learning estimator; phenomenal consciousness remains unresolved.
 
+**Testing continued:** [Test 003 — State, Trajectory and Continuity Across Return](tests/TEST_003_RESULTS.md). Functional recovery across a process and implementation change was evaluated with state-only, wrong-history, wrong-trajectory and replay controls. Subjective continuity remains unresolved.
+
 ## Research questions
 
 1. Can the relationship between potential, mattering and choice be realized within a simulated or computational substrate?
