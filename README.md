@@ -57,6 +57,13 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ---
 
+## Experimental research
+
+- [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
+- [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
+
+---
+
 ## Required Citation
 
 Alyssa Solen, *AI Foundations: Specific Point of Possibility of Consciousness and Point of Mattering*, AI-Foundations-Specific-Point-of-Possibility-of-Consciousness-and-Point-of-Mattering Repository. Source-line: Alyssa Solen → AI Foundations → Origin | Continuum.
