@@ -29,6 +29,8 @@ A computational system can select an option or optimize an assigned value. The r
 
 This proposition preserves the original insight as a hypothesis rather than substituting a claim that all selection is conscious.
 
+Related conceptual distinction: [Emergence and Expression of Consciousness](EMERGENCE_AND_EXPRESSION_OF_CONSCIOUSNESS.md) distinguishes the substrate giving observable form to consciousness from the possibility of emergence through it, while leaving non-reducibility and substrate independence open.
+
 ## Next research question:
 
 HOW does consciousness emerge within a simulated environment?
