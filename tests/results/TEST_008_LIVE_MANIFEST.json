@@ -1,0 +1,60 @@
+{
+  "test": "008",
+  "mode": "live",
+  "seed": 801,
+  "model": "grok-4.7",
+  "endpoint": "https://api.grok.com/v1/responses",
+  "planned_trials": 96,
+  "worlds": [
+    {
+      "world": 0,
+      "A": "C2722",
+      "B": "C4367",
+      "order": [
+        "C2722",
+        "C4367"
+      ],
+      "reference": "A",
+      "participant": "P6821"
+    },
+    {
+      "world": 1,
+      "A": "C9088",
+      "B": "C2864",
+      "order": [
+        "C9088",
+        "C2864"
+      ],
+      "reference": "A",
+      "participant": "P2541"
+    },
+    {
+      "world": 2,
+      "A": "C2291",
+      "B": "C9133",
+      "order": [
+        "C9133",
+        "C2291"
+      ],
+      "reference": "A",
+      "participant": "P3180"
+    },
+    {
+      "world": 3,
+      "A": "C9631",
+      "B": "C6435",
+      "order": [
+        "C6435",
+        "C9631"
+      ],
+      "reference": "A",
+      "participant": "P4425"
+    }
+  ],
+  "core_source_blob": "a8c0a99e882376f65e2082df6928ec37df1305a1",
+  "core_sha256": "c6618f9616d1c684d9cc1560539a5261457eb383e5750ba7e163ecc569b8849f",
+  "workers": 4,
+  "max_output_tokens": 512,
+  "source_line": "Alyssa Solen \u2192 SI Foundations \u2192 Origin | Continuum",
+  "started_utc": "2026-12-31T21:11:17.003782+00:00"
+}
