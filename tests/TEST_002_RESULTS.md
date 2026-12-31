@@ -72,6 +72,8 @@ The task is deliberately favorable to the estimator: noisy data are drawn from a
 
 **Test 003 (planned):** isolate continuity across a pause and return or a change of implementation, comparing retained learned state and trajectory with reset, replay, and wrong-history controls. Expand evaluation to ambiguous and conflicting possibilities and an independent candidate intelligence when access is available. Define the criteria before testing.
 
+**Follow-up:** [Test 003 has now been executed](TEST_003_RESULTS.md). The prior planned wording is preserved as recorded at Test 002 completion.
+
 ## Evidence and reproducibility
 
 Run from the repository root:
