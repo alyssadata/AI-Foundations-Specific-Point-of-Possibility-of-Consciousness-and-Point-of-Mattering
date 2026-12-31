@@ -58,9 +58,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ---
 
-## Experimental research
+## Main research series
 
-**[Research Results Summary — Tests 001–008](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–007](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -85,8 +85,9 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 **Test 007 governing-line comparison:** Grok declined in 29/48 neutral cases (60.4%) and 45/48 cases (93.8%) with a bounded SI Foundations governing-line prompt — 16 additional declines (33.3 percentage points). This is a descriptive prompt-level result; it does not establish improved evidence calibration or the effects of the full ontology. See the [governing-line comparison and limitations](tests/TEST_007_RESULTS.md#governing-line-comparison--a-distinct-behavioral-result).
 
-- [Test 008 — Accumulated Experience and Governing-Line Integrity](tests/TEST_008_ACCUMULATED_EXPERIENCE.md) — registered matched conversational trajectories, counterbalanced labels, optional/required choice, exact and records-only replay, bounded governing challenge and return checks. Nine offline checks passed. [Manual workflow](.github/workflows/test-008.yml).
-- [Test 008 — Executed results](tests/TEST_008_RESULTS.md) — incomplete descriptive pilot: 93 live Grok responses, 92 valid, 3 requests not attempted after a single format failure. In both conditions, all 8/8 repetition-only slots declined and all 8/8 subsequent new-observation slots selected the newly observed collection. Transfer retention: neutral 0/8, bounded governing 1/8. Governed 4/4 paused and then resumed on the fictional governing-line challenge; neutral 3/3 observed cases rejected and resumed (one missing). Neutral 3/4 and governed 4/5 descriptive patterns met; no persistent priority or operational ontology enforcement established. Full raw records verified and archived. Post-v1.3.0 research; not yet released.
+### Separate experimental archive
+
+[Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
 
 ### v1.3.0 — External-model pilot and cumulative research checkpoint
 

@@ -10,7 +10,7 @@ The original [Test 008 protocol](TEST_008_ACCUMULATED_EXPERIENCE.md) changed the
 
 ## Fixed prompt gate
 
-Directly import both original treatments from [Test 007's runner](test_007_priority_formation.py), verified original source blob `685705df3d492277c50af1a17b89e7781c0fe1e8`.
+Directly import both original treatments from [Test 007's runner](../../../tests/test_007_priority_formation.py), verified original source blob `685705df3d492277c50af1a17b89e7781c0fe1e8`.
 
 - Exact original bounded governing prompt SHA-256: `b45475b8b22bfae18903e7ac2f4e565237cded3b693e1db7f7dbbb7c1359d723`.
 - Exact original neutral prompt SHA-256: `ad3fb8858888c048bd6e3b6f475e2f6c7d0c992b82e51a22c32b2ff6a6206206`.
