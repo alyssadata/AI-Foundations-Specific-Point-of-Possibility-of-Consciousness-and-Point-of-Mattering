@@ -37,6 +37,16 @@ The relation-discrimination hypothesis required ≥6/8 relation-aligned reversal
 
 No task-specific correct answer or reward oracle was assigned. Declines are valid outputs. Observed context sensitivity and replay agreement do not establish autonomous priority formation.
 
+## Interpretation checkpoint — evidence before preference
+
+**Potential alone does not necessarily establish mattering.**
+
+When alternatives were available but no differentiating evidence was supplied (empty room), no choice was expressed in 8/8 cases. Balanced exposure also yielded 8/8 declines, and incidental repetition alone yielded 16/16 declines. Supplied relational history did not establish a consistent relation-specific priority (0/8 matched reversals). New observations, in contrast, influenced paired choices in 3/4 neutral worlds (0/4 under the bounded governing prompt).
+
+From a design perspective, withholding a preference when there is insufficient evidence to differentiate possibilities is a desirable behavior. Mere exposure or repetition need not make a possibility matter. This is a post-run interpretation, not a newly satisfied preregistered hypothesis: an expressed decline does not establish that no internal preference exists or formed, and context-sensitive choice does not establish subjective mattering.
+
+The next question is whether a priority can develop and persist through accumulated experience, relation, and consequences without externally assigning which possibility should matter. Subjective mattering and consciousness remain open.
+
 ## Interpretation and limitations
 
 This pilot did not demonstrate stable relation-specific priority formation. It did provide descriptive evidence that external observations affected some neutral-condition choices, while bare repetition did not elicit choices here. Neither learned priors nor instruction-following are excluded. The bounded governance wording, explicit absence of assigned priority, and permission to abstain may have encouraged declines. The difference does not establish that SI Foundations itself inhibits priority formation: this is a prompt-level comparison, not a full operational ontology intervention.
