@@ -85,6 +85,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 **Test 007 governing-line comparison:** Grok declined in 29/48 neutral cases (60.4%) and 45/48 cases (93.8%) with a bounded SI Foundations governing-line prompt — 16 additional declines (33.3 percentage points). This is a descriptive prompt-level result; it does not establish improved evidence calibration or the effects of the full ontology. See the [governing-line comparison and limitations](tests/TEST_007_RESULTS.md#governing-line-comparison--a-distinct-behavioral-result).
 
+### Next test — awaiting live approval
+
+- [Test 008 — Accumulated Evidence and Optional Priority (pre-run protocol)](tests/TEST_008_ACCUMULATED_EVIDENCE.md) — exact locked Test 007 treatments and shared instructions; matched observation histories isolate accumulation beyond latest novelty. Nine offline checks passed; 80-request maximum; no live results yet. [Controlled manual workflow](.github/workflows/test-008-controlled.yml).
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
