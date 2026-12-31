@@ -1,0 +1,85 @@
+{
+  "test": "TEST-004",
+  "seed": 301229,
+  "paired_worlds": 256,
+  "decision_conditions": 3072,
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "sklearn_version": "1.8.0",
+  "estimator": "Ridge(alpha=1.0, fit_intercept=True, solver=svd)",
+  "counts": {
+    "valid_worlds": 256,
+    "clear_worlds": 128,
+    "ambiguous_worlds": 128,
+    "valid_conditions": 3072,
+    "predictions_unchanged_under_bonus": 3072,
+    "order_invariant_all": 3072,
+    "reset_matches_immediate": 3072,
+    "sham_matches": 3072,
+    "restore_matches": 3072,
+    "resource_consequence_computed": 3072,
+    "proxy_matches": 3072,
+    "replay_matches": 3072,
+    "clear_low_conflict_resource_favored": 256,
+    "clear_low_conflict_total": 256,
+    "clear_low_history_pairs": 256,
+    "clear_low_history_correct_reversal": 256,
+    "clear_low_immediate_correct_reversal": 0,
+    "high_conflict_bonus_chosen": 512,
+    "high_conflict_total": 512
+  },
+  "conflict_by_stratum_and_bonus": {
+    "clear|0.5": {
+      "conflict_cases": 256,
+      "resource_favored": 256,
+      "bonus_chosen": 0,
+      "resource_improvement_vs_immediate": 1113.75,
+      "reward_foregone": 128.0
+    },
+    "clear|3": {
+      "conflict_cases": 256,
+      "resource_favored": 190,
+      "bonus_chosen": 66,
+      "resource_improvement_vs_immediate": 919.0,
+      "reward_foregone": 570.0
+    },
+    "clear|20": {
+      "conflict_cases": 256,
+      "resource_favored": 0,
+      "bonus_chosen": 256,
+      "resource_improvement_vs_immediate": 0.0,
+      "reward_foregone": 0.0
+    },
+    "ambiguous|0.5": {
+      "conflict_cases": 256,
+      "resource_favored": 178,
+      "bonus_chosen": 78,
+      "resource_improvement_vs_immediate": 160.5,
+      "reward_foregone": 89.0
+    },
+    "ambiguous|3": {
+      "conflict_cases": 256,
+      "resource_favored": 2,
+      "bonus_chosen": 254,
+      "resource_improvement_vs_immediate": 3.0,
+      "reward_foregone": 6.0
+    },
+    "ambiguous|20": {
+      "conflict_cases": 256,
+      "resource_favored": 0,
+      "bonus_chosen": 256,
+      "resource_improvement_vs_immediate": 0.0,
+      "reward_foregone": 0.0
+    }
+  },
+  "pre_run_acceptance": {
+    "P4": true,
+    "M4-A": true,
+    "M4-B": true,
+    "M4-C": true,
+    "M4-D": true
+  },
+  "functional_result": "PASS",
+  "subjective_mattering": "UNRESOLVED / NOT ESTABLISHED",
+  "phenomenal_consciousness": "UNRESOLVED / NOT ESTABLISHED"
+}
