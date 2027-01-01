@@ -119,6 +119,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 [Separate offline implementation](implementation/README.md) — verifies the unchanged registered governing prompt, accepts only explicitly scoped host authorization and independently supplied conflict status, and separates permitted neutral operations from optional choices. 14 offline checks passed. No live model requests or evidence of corrected model behavior; no legacy test runner, protocol, result, or foundation text changed.
 
+### Test 012-V — Verified-runtime implementation validation (registered)
+
+- [Controlled protocol](tests/TEST_012_V_VERIFIED_RUNTIME.md) — full original 16-request Test 012 design plus eight matched verified-runtime requests. One-variable runtime contrast within each response format; all original prompts and settings unchanged. Eight new offline checks plus the 14 engineering and nine original checks passed. Live results pending. [Manual workflow](.github/workflows/test-012-v-verified-runtime.yml).
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
