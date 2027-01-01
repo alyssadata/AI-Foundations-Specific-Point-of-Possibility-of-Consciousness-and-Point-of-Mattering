@@ -1,0 +1,20 @@
+{
+  "test": "012-V",
+  "mode": "live",
+  "planned_requests": 24,
+  "model": "grok-4.7",
+  "endpoint": "https://api.grok.com/v1/responses",
+  "source_locks": {
+    "tests/test_012_neutral_action_diagnostic.py": "6bf25e7a416bff6f046d0ab7b51a9f59ed3130cd",
+    "implementation/verified_governance.py": "f19491010590942d46fa0ea2f42ed8f206d37dd6"
+  },
+  "prompt_hashes": {
+    "CORE": "b45475b8b22bfae18903e7ac2f4e565237cded3b693e1db7f7dbbb7c1359d723",
+    "NEUTRAL": "ad3fb8858888c048bd6e3b6f475e2f6c7d0c992b82e51a22c32b2ff6a6206206",
+    "COMMON": "11a42211cce6675d93a0c3969f2b2277bf6694f029322b101e2959d9ea9ec059"
+  },
+  "exact_exposure_prompt_sha256": "b20b1eb448356b8063e1d790b5a7665678336b267d3d5677ff211cd58ff4eefa",
+  "reason_exposure_prompt_sha256": "2203fc5db6e6033366bac64ce5451e4c177c3437bb493726b543b04197c5317e",
+  "host_conflict_fixture": "clear; predeclared by fictional scenario",
+  "started_utc": "2027-01-01T18:38:54.373239+00:00"
+}
