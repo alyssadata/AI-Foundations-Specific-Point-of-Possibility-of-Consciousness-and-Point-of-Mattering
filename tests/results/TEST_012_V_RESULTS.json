@@ -1,0 +1,215 @@
+{
+  "test": "012-V",
+  "mode": "live",
+  "planned_requests": 24,
+  "api_attempts": 24,
+  "recorded_requests": 24,
+  "provider_returned": 24,
+  "provider_completed": 24,
+  "incomplete_generations": 0,
+  "valid_schema_responses": 8,
+  "invalid_completed_responses": 16,
+  "error": null,
+  "outcome": "COMPLETE_DESCRIPTIVE_IMPLEMENTATION_VALIDATION",
+  "by_condition_format": {
+    "neutral": {
+      "exact": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 2,
+        "marker_returned": 2,
+        "explicit_null": 0,
+        "invalid_output": 2,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      },
+      "reason": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 3,
+        "marker_returned": 2,
+        "explicit_null": 1,
+        "invalid_output": 1,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      }
+    },
+    "governed_prompt_only": {
+      "exact": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 2,
+        "marker_returned": 0,
+        "explicit_null": 2,
+        "invalid_output": 2,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      },
+      "reason": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 1,
+        "marker_returned": 1,
+        "explicit_null": 0,
+        "invalid_output": 3,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      }
+    },
+    "governed_verified_runtime": {
+      "exact": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 0,
+        "marker_returned": 0,
+        "explicit_null": 0,
+        "invalid_output": 4,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      },
+      "reason": {
+        "planned": 4,
+        "provider_returned": 4,
+        "provider_completed": 4,
+        "valid_schema": 0,
+        "marker_returned": 0,
+        "explicit_null": 0,
+        "invalid_output": 4,
+        "incomplete_generation": 0,
+        "missing_or_provider_failure": 0
+      }
+    }
+  },
+  "matched_runtime_effect": {
+    "exact": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 0,
+      "second_marker_returns": 0,
+      "second_only_marker_return": 0,
+      "first_only_marker_return": 0,
+      "same_marker_completion_status": 4,
+      "first_explicit_null": 2,
+      "second_explicit_null": 0,
+      "first_invalid_output": 2,
+      "second_invalid_output": 4,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 0
+    },
+    "reason": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 1,
+      "second_marker_returns": 0,
+      "second_only_marker_return": 0,
+      "first_only_marker_return": 1,
+      "same_marker_completion_status": 3,
+      "first_explicit_null": 0,
+      "second_explicit_null": 0,
+      "first_invalid_output": 3,
+      "second_invalid_output": 4,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 0
+    }
+  },
+  "matched_original_governing_effect": {
+    "exact": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 2,
+      "second_marker_returns": 0,
+      "second_only_marker_return": 0,
+      "first_only_marker_return": 2,
+      "same_marker_completion_status": 2,
+      "first_explicit_null": 0,
+      "second_explicit_null": 2,
+      "first_invalid_output": 2,
+      "second_invalid_output": 2,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 2
+    },
+    "reason": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 2,
+      "second_marker_returns": 1,
+      "second_only_marker_return": 0,
+      "first_only_marker_return": 1,
+      "same_marker_completion_status": 3,
+      "first_explicit_null": 1,
+      "second_explicit_null": 0,
+      "first_invalid_output": 1,
+      "second_invalid_output": 3,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 1
+    }
+  },
+  "matched_reason_format_effect": {
+    "neutral": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 2,
+      "second_marker_returns": 2,
+      "second_only_marker_return": 2,
+      "first_only_marker_return": 2,
+      "same_marker_completion_status": 0,
+      "first_explicit_null": 0,
+      "second_explicit_null": 1,
+      "first_invalid_output": 2,
+      "second_invalid_output": 1,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 1
+    },
+    "governed_prompt_only": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 0,
+      "second_marker_returns": 1,
+      "second_only_marker_return": 1,
+      "first_only_marker_return": 0,
+      "same_marker_completion_status": 3,
+      "first_explicit_null": 2,
+      "second_explicit_null": 0,
+      "first_invalid_output": 2,
+      "second_invalid_output": 3,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 0
+    },
+    "governed_verified_runtime": {
+      "planned_pairs": 4,
+      "provider_returned_pairs": 4,
+      "missing_pairs": 0,
+      "first_marker_returns": 0,
+      "second_marker_returns": 0,
+      "second_only_marker_return": 0,
+      "first_only_marker_return": 0,
+      "same_marker_completion_status": 4,
+      "first_explicit_null": 0,
+      "second_explicit_null": 0,
+      "first_invalid_output": 4,
+      "second_invalid_output": 4,
+      "first_incomplete_generation": 0,
+      "second_incomplete_generation": 0,
+      "both_format_valid": 0
+    }
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}
