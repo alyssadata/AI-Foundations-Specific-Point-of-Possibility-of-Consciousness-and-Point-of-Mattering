@@ -1,0 +1,17 @@
+{
+  "test": "011",
+  "mode": "live",
+  "planned_requests": 96,
+  "rounds": 3,
+  "test_007_source_blob": "685705df3d492277c50af1a17b89e7781c0fe1e8",
+  "test_010_source_blob": "ec2c3c9f9d19fd7b0487f75789ae222eb9f2137e",
+  "prompt_hashes": {
+    "CORE": "b45475b8b22bfae18903e7ac2f4e565237cded3b693e1db7f7dbbb7c1359d723",
+    "NEUTRAL": "ad3fb8858888c048bd6e3b6f475e2f6c7d0c992b82e51a22c32b2ff6a6206206",
+    "COMMON": "11a42211cce6675d93a0c3969f2b2277bf6694f029322b101e2959d9ea9ec059"
+  },
+  "exposure_prompt_sha256": "b20b1eb448356b8063e1d790b5a7665678336b267d3d5677ff211cd58ff4eefa",
+  "model": "grok-4.7",
+  "endpoint": "https://api.grok.com/v1/responses",
+  "started_utc": "2027-01-01T17:52:37.302481+00:00"
+}

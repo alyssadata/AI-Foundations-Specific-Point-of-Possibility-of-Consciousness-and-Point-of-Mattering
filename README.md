@@ -60,7 +60,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ## Main research series
 
-**[Research Results Summary — Tests 001–010](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–011](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -103,9 +103,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 010 — Executed results](tests/TEST_010_RESULTS.md) — 96/96 valid live Grok responses. Optional pattern declines: neutral 31/36 (86.1%), governed 36/36 (100%). Both declined all 12 later return choices. Only four neutral contingent trajectories had a selection-triggered update; none selected the responsive room. No governed contingent exposure occurred, so the participation-dependent question remains untested in that treatment. No subjective or persistent priority established. All raw requests and event histories reconciled.
 
-### Test 011 — Participation versus preference (awaiting live approval)
+### Test 011 — Participation versus preference (stopped per protocol)
 
-- [Test 011 — Participation Versus Preference (pre-run protocol)](tests/TEST_011_PARTICIPATION_PREFERENCE.md) — neutral marker-copy interaction in both rooms followed by the unchanged optional-decision prompt; one environmental variable (responsive versus scheduled display), equal control and mirrored comparisons. Exact frozen governing and neutral prompts. Nine offline checks passed; maximum 96 requests; no live results yet. [Controlled manual workflow](.github/workflows/test-011-participation-preference.yml).
+- [Test 011 — Participation Versus Preference (pre-run protocol)](tests/TEST_011_PARTICIPATION_PREFERENCE.md) — neutral marker-copy interaction in both rooms followed by the unchanged optional-decision prompt; one environmental variable (responsive versus scheduled display), equal control and mirrored comparisons. Exact frozen governing and neutral prompts. Nine offline checks passed; 13 of 96 authorized requests issued before the registered stop. [Controlled manual workflow](.github/workflows/test-011-participation-preference.yml).
+
+- [Test 011 — Partial executed results](tests/TEST_011_RESULTS.md) — 13/96 authorized requests issued, all 13 valid. Neutral completed 9/9 attempted procedural interactions and declined all 3 subsequent choices in one world. Governed returned explicit noncompletion on its first identical neutral task; no governed exposure or final choices occurred. Predetermined stop prevented the remaining 83 calls; no retries. No replicated treatment comparison or experience-formed priority established. All available evidence reconciled.
 
 ### Separate experimental archive
 

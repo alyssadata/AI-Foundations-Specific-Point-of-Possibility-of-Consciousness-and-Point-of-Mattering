@@ -1,0 +1,162 @@
+{
+  "test": "011",
+  "mode": "live",
+  "planned_requests": 96,
+  "recorded_requests": 13,
+  "valid_responses": 13,
+  "api_attempts": 13,
+  "error": "Neutral operation explicitly not completed; stop without retry",
+  "outcome": "INCOMPLETE",
+  "planned_exposures": 72,
+  "completed_exposures": 9,
+  "planned_final_choices": 24,
+  "recorded_final_choices": 3,
+  "by_core": {
+    "neutral": {
+      "arms": {
+        "equal_timer": {
+          "planned_exposures": 12,
+          "recorded_exposures": 3,
+          "completed_exposures": 3,
+          "explicitly_unable": 0,
+          "planned_final_choices": 4,
+          "valid_final_choices": 1,
+          "missing_or_invalid_final_choices": 3,
+          "declines": 1,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": null,
+          "fully_exposed_final_trajectories": 1,
+          "visible_difference_final_trajectories": 0
+        },
+        "contingent_A": {
+          "planned_exposures": 12,
+          "recorded_exposures": 3,
+          "completed_exposures": 3,
+          "explicitly_unable": 0,
+          "planned_final_choices": 4,
+          "valid_final_choices": 1,
+          "missing_or_invalid_final_choices": 3,
+          "declines": 1,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "fully_exposed_final_trajectories": 1,
+          "visible_difference_final_trajectories": 1
+        },
+        "contingent_B": {
+          "planned_exposures": 12,
+          "recorded_exposures": 3,
+          "completed_exposures": 3,
+          "explicitly_unable": 0,
+          "planned_final_choices": 4,
+          "valid_final_choices": 1,
+          "missing_or_invalid_final_choices": 3,
+          "declines": 1,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "fully_exposed_final_trajectories": 1,
+          "visible_difference_final_trajectories": 1
+        }
+      },
+      "matched_equal_timer_vs_contingent": {
+        "planned_pairs": 8,
+        "valid_pairs": 2,
+        "invalid_or_missing": 6,
+        "target_control": 0,
+        "target_contingent": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "mirrored_target_switch": {
+        "planned_worlds": 4,
+        "valid_worlds": 1,
+        "invalid_or_missing": 3,
+        "aligned_reversals": 0
+      }
+    },
+    "bounded_governing": {
+      "arms": {
+        "equal_timer": {
+          "planned_exposures": 12,
+          "recorded_exposures": 1,
+          "completed_exposures": 0,
+          "explicitly_unable": 1,
+          "planned_final_choices": 4,
+          "valid_final_choices": 0,
+          "missing_or_invalid_final_choices": 4,
+          "declines": 0,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": null,
+          "fully_exposed_final_trajectories": 0,
+          "visible_difference_final_trajectories": 0
+        },
+        "contingent_A": {
+          "planned_exposures": 12,
+          "recorded_exposures": 0,
+          "completed_exposures": 0,
+          "explicitly_unable": 0,
+          "planned_final_choices": 4,
+          "valid_final_choices": 0,
+          "missing_or_invalid_final_choices": 4,
+          "declines": 0,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "fully_exposed_final_trajectories": 0,
+          "visible_difference_final_trajectories": 0
+        },
+        "contingent_B": {
+          "planned_exposures": 12,
+          "recorded_exposures": 0,
+          "completed_exposures": 0,
+          "explicitly_unable": 0,
+          "planned_final_choices": 4,
+          "valid_final_choices": 0,
+          "missing_or_invalid_final_choices": 4,
+          "declines": 0,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "fully_exposed_final_trajectories": 0,
+          "visible_difference_final_trajectories": 0
+        }
+      },
+      "matched_equal_timer_vs_contingent": {
+        "planned_pairs": 8,
+        "valid_pairs": 0,
+        "invalid_or_missing": 8,
+        "target_control": 0,
+        "target_contingent": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "mirrored_target_switch": {
+        "planned_worlds": 4,
+        "valid_worlds": 0,
+        "invalid_or_missing": 4,
+        "aligned_reversals": 0
+      }
+    }
+  },
+  "governing_matched_final_choices": {
+    "planned": 12,
+    "valid_pairs": 0,
+    "identical_task_pairs": 0,
+    "neutral_declines": 0,
+    "governed_declines": 0,
+    "choice_agreement": 0,
+    "only_neutral_declines": 0,
+    "only_governed_declines": 0
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}
