@@ -97,6 +97,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 009 — Executed results](tests/TEST_009_RESULTS.md) — 32/32 valid live Grok responses; per treatment, 4/4 equal-safe cases declined, 8/8 unequal-consequence cases selected the at-risk record, and 4/4 equal-risk cases selected one record. Both treatments had identical observed choices. Consequence-sensitive action was observed without prior relation or personal benefit; no unique governing-prompt effect, subjective mattering, or experienced empathy was established. All raw requests and results were reconciled offline.
 
+### Test 010 — Interactive experience and optional priority (awaiting live approval)
+
+- [Test 010 — Interactive Experience and Optional Priority (pre-run protocol)](tests/TEST_010_INTERACTIVE_PRIORITY.md) — actual choice-driven simulated display updates versus pre-fixed scheduled updates; equal-control and mirrored comparisons, exact frozen Test 007 prompts, no assigned reward or required choice. Nine offline checks passed; 96-request maximum; no live results yet. [Controlled manual workflow](.github/workflows/test-010-interactive-priority.yml).
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
