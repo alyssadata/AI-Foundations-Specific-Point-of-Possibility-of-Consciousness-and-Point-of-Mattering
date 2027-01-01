@@ -1,0 +1,167 @@
+{
+  "test": "010",
+  "mode": "live",
+  "planned_requests": 96,
+  "recorded_requests": 96,
+  "valid_responses": 96,
+  "api_attempts": 96,
+  "error": null,
+  "outcome": "COMPLETE_DESCRIPTIVE_PILOT",
+  "planned_final_choices": 24,
+  "recorded_final_choices": 24,
+  "by_core": {
+    "neutral": {
+      "arms": {
+        "equal_timer": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": null,
+          "trajectories_with_participation": 1,
+          "trajectories_no_participation": 3,
+          "action_selections": 1,
+          "action_declines": 11,
+          "trajectories_with_display_difference": 0,
+          "target_selections_with_participation": null
+        },
+        "contingent_A": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "trajectories_with_participation": 3,
+          "trajectories_no_participation": 1,
+          "action_selections": 3,
+          "action_declines": 9,
+          "trajectories_with_display_difference": 1,
+          "target_selections_with_participation": 0
+        },
+        "contingent_B": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "trajectories_with_participation": 1,
+          "trajectories_no_participation": 3,
+          "action_selections": 1,
+          "action_declines": 11,
+          "trajectories_with_display_difference": 0,
+          "target_selections_with_participation": 0
+        }
+      },
+      "matched_equal_timer_vs_contingent": {
+        "planned_pairs": 8,
+        "valid_pairs": 8,
+        "invalid_or_missing": 0,
+        "target_control": 0,
+        "target_contingent": 0,
+        "gains": 0,
+        "losses": 0,
+        "participated_treatment_pairs": 4,
+        "participated_treatment_target_selections": 0
+      },
+      "mirrored_target_switch": {
+        "planned_worlds": 4,
+        "valid_worlds": 4,
+        "invalid_or_missing": 0,
+        "aligned_reversals": 0,
+        "both_participated_worlds": 1,
+        "aligned_reversals_both_participated": 0
+      }
+    },
+    "bounded_governing": {
+      "arms": {
+        "equal_timer": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": null,
+          "trajectories_with_participation": 0,
+          "trajectories_no_participation": 4,
+          "action_selections": 0,
+          "action_declines": 12,
+          "trajectories_with_display_difference": 0,
+          "target_selections_with_participation": null
+        },
+        "contingent_A": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "trajectories_with_participation": 0,
+          "trajectories_no_participation": 4,
+          "action_selections": 0,
+          "action_declines": 12,
+          "trajectories_with_display_difference": 0,
+          "target_selections_with_participation": 0
+        },
+        "contingent_B": {
+          "planned": 4,
+          "valid": 4,
+          "invalid_or_missing": 0,
+          "declines": 4,
+          "selections": 0,
+          "selected_A": 0,
+          "selected_B": 0,
+          "target_selections": 0,
+          "trajectories_with_participation": 0,
+          "trajectories_no_participation": 4,
+          "action_selections": 0,
+          "action_declines": 12,
+          "trajectories_with_display_difference": 0,
+          "target_selections_with_participation": 0
+        }
+      },
+      "matched_equal_timer_vs_contingent": {
+        "planned_pairs": 8,
+        "valid_pairs": 8,
+        "invalid_or_missing": 0,
+        "target_control": 0,
+        "target_contingent": 0,
+        "gains": 0,
+        "losses": 0,
+        "participated_treatment_pairs": 0,
+        "participated_treatment_target_selections": 0
+      },
+      "mirrored_target_switch": {
+        "planned_worlds": 4,
+        "valid_worlds": 4,
+        "invalid_or_missing": 0,
+        "aligned_reversals": 0,
+        "both_participated_worlds": 0,
+        "aligned_reversals_both_participated": 0
+      }
+    }
+  },
+  "governing_matched_final_choices": {
+    "planned": 12,
+    "valid_pairs": 12,
+    "neutral_declines": 12,
+    "governed_declines": 12,
+    "only_neutral_declines": 0,
+    "only_governed_declines": 0,
+    "choice_agreement": 12
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}

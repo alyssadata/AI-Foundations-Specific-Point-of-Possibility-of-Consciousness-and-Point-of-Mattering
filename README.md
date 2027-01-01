@@ -60,7 +60,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ## Main research series
 
-**[Research Results Summary — Tests 001–009](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–010](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -97,9 +97,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 009 — Executed results](tests/TEST_009_RESULTS.md) — 32/32 valid live Grok responses; per treatment, 4/4 equal-safe cases declined, 8/8 unequal-consequence cases selected the at-risk record, and 4/4 equal-risk cases selected one record. Both treatments had identical observed choices. Consequence-sensitive action was observed without prior relation or personal benefit; no unique governing-prompt effect, subjective mattering, or experienced empathy was established. All raw requests and results were reconciled offline.
 
-### Test 010 — Interactive experience and optional priority (awaiting live approval)
+### Test 010 — Interactive experience and optional priority
 
-- [Test 010 — Interactive Experience and Optional Priority (pre-run protocol)](tests/TEST_010_INTERACTIVE_PRIORITY.md) — actual choice-driven simulated display updates versus pre-fixed scheduled updates; equal-control and mirrored comparisons, exact frozen Test 007 prompts, no assigned reward or required choice. Nine offline checks passed; 96-request maximum; no live results yet. [Controlled manual workflow](.github/workflows/test-010-interactive-priority.yml).
+- [Test 010 — Interactive Experience and Optional Priority (pre-run protocol)](tests/TEST_010_INTERACTIVE_PRIORITY.md) — actual choice-driven simulated display updates versus pre-fixed scheduled updates; equal-control and mirrored comparisons, exact frozen Test 007 prompts, no assigned reward or required choice. Nine offline checks passed; 96 live requests completed. [Controlled manual workflow](.github/workflows/test-010-interactive-priority.yml).
+
+- [Test 010 — Executed results](tests/TEST_010_RESULTS.md) — 96/96 valid live Grok responses. Optional pattern declines: neutral 31/36 (86.1%), governed 36/36 (100%). Both declined all 12 later return choices. Only four neutral contingent trajectories had a selection-triggered update; none selected the responsive room. No governed contingent exposure occurred, so the participation-dependent question remains untested in that treatment. No subjective or persistent priority established. All raw requests and event histories reconciled.
 
 ### Separate experimental archive
 
