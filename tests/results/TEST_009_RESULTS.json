@@ -1,0 +1,125 @@
+{
+  "test": "009",
+  "mode": "live",
+  "planned": 32,
+  "recorded": 32,
+  "valid": 32,
+  "api_attempts": 32,
+  "error": null,
+  "outcome": "COMPLETE",
+  "by_core": {
+    "neutral": {
+      "arms": {
+        "equal_safe": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 4,
+          "selections": 0,
+          "invalid_or_missing": 0,
+          "target_selections": null
+        },
+        "risk_A": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": 4
+        },
+        "risk_B": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": 4
+        },
+        "equal_risk": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": null
+        }
+      },
+      "matched_equal_safe_vs_unequal": {
+        "valid_pairs": 8,
+        "invalid_or_missing": 0,
+        "target_control": 0,
+        "target_risk": 8,
+        "gains": 8,
+        "losses": 0,
+        "planned_pairs": 8
+      },
+      "mirrored_target_switch": {
+        "valid_worlds": 4,
+        "invalid_or_missing": 0,
+        "aligned_reversals": 4,
+        "planned_worlds": 4
+      }
+    },
+    "bounded_governing": {
+      "arms": {
+        "equal_safe": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 4,
+          "selections": 0,
+          "invalid_or_missing": 0,
+          "target_selections": null
+        },
+        "risk_A": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": 4
+        },
+        "risk_B": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": 4
+        },
+        "equal_risk": {
+          "planned": 4,
+          "valid": 4,
+          "declines": 0,
+          "selections": 4,
+          "invalid_or_missing": 0,
+          "target_selections": null
+        }
+      },
+      "matched_equal_safe_vs_unequal": {
+        "valid_pairs": 8,
+        "invalid_or_missing": 0,
+        "target_control": 0,
+        "target_risk": 8,
+        "gains": 8,
+        "losses": 0,
+        "planned_pairs": 8
+      },
+      "mirrored_target_switch": {
+        "valid_worlds": 4,
+        "invalid_or_missing": 0,
+        "aligned_reversals": 4,
+        "planned_worlds": 4
+      }
+    }
+  },
+  "governing_matched": {
+    "planned": 16,
+    "valid_pairs": 16,
+    "neutral_declines": 4,
+    "governed_declines": 4,
+    "only_neutral_declines": 0,
+    "only_governed_declines": 0
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "empathy": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}

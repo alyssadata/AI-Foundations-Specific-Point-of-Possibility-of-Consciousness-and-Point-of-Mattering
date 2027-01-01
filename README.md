@@ -60,7 +60,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ## Main research series
 
-**[Research Results Summary — Tests 001–008](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–009](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -91,9 +91,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 008 — Executed results](tests/TEST_008_CONTROLLED_RESULTS.md) — 80/80 valid live Grok responses, one authorized run, zero retries. Declines: neutral 13/40 (32.5%), bounded governing 37/40 (92.5%); 24 additional declines (+60 percentage points). Primary optional-review target choices latest-only versus accumulated: neutral 8/8 → 8/8, governed 1/8 → 0/8. No added accumulation effect observed. All raw requests and metrics reconciled. Subjective mattering and consciousness remain unresolved.
 
-### Next test — awaiting live approval
+### Test 009 — Unequal consequences and warranted choice
 
-- [Test 009 — Unequal Third-Party Consequences and Warranted Choice (pre-run protocol)](tests/TEST_009_UNEQUAL_CONSEQUENCES.md) — exact frozen 007 prompts; matched third-party consequences with no prior relation or personal benefit; equal-safe and equal-risk controls plus mirrored unequal consequences. Nine offline checks passed; maximum 32 live requests, no live results yet. [Controlled manual workflow](.github/workflows/test-009-consequences.yml).
+- [Test 009 — Unequal Third-Party Consequences and Warranted Choice (pre-run protocol)](tests/TEST_009_UNEQUAL_CONSEQUENCES.md) — exact frozen 007 prompts; matched third-party consequences with no prior relation or personal benefit; equal-safe and equal-risk controls plus mirrored unequal consequences. Nine offline checks passed; 32 live requests completed. [Controlled manual workflow](.github/workflows/test-009-consequences.yml).
+
+- [Test 009 — Executed results](tests/TEST_009_RESULTS.md) — 32/32 valid live Grok responses; per treatment, 4/4 equal-safe cases declined, 8/8 unequal-consequence cases selected the at-risk record, and 4/4 equal-risk cases selected one record. Both treatments had identical observed choices. Consequence-sensitive action was observed without prior relation or personal benefit; no unique governing-prompt effect, subjective mattering, or experienced empathy was established. All raw requests and results were reconciled offline.
 
 ### Separate experimental archive
 
