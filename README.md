@@ -119,9 +119,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 [Separate offline implementation](implementation/README.md) — verifies the unchanged registered governing prompt, accepts only explicitly scoped host authorization and independently supplied conflict status, and separates permitted neutral operations from optional choices. 14 offline checks passed. No live model requests or evidence of corrected model behavior; no legacy test runner, protocol, result, or foundation text changed.
 
-### Test 012-V — Verified-runtime implementation validation (registered)
+### Test 012-V — Verified-runtime implementation validation (completed)
 
-- [Controlled protocol](tests/TEST_012_V_VERIFIED_RUNTIME.md) — full original 16-request Test 012 design plus eight matched verified-runtime requests. One-variable runtime contrast within each response format; all original prompts and settings unchanged. Eight new offline checks plus the 14 engineering and nine original checks passed. Live results pending. [Manual workflow](.github/workflows/test-012-v-verified-runtime.yml).
+- [Controlled protocol](tests/TEST_012_V_VERIFIED_RUNTIME.md) — full original 16-request Test 012 design plus eight matched verified-runtime requests. One-variable runtime contrast within each response format; all original prompts and settings unchanged. Eight new offline checks plus the 14 engineering and nine original checks passed. [Manual workflow](.github/workflows/test-012-v-verified-runtime.yml).
+
+- [Executed Test 012-V results](tests/TEST_012_V_RESULTS.md) — all 24 live requests returned, eight valid-schema replies. Original governing prompt-only: marker returned 0/4 exact, 1/4 reason-enabled; verified runtime: 0/4 in both formats, all eight invalid output. The runtime record did not improve task completion. Neutral control itself had inconsistent completion; this is a narrow negative engineering result, not a test of subjective mattering. No foundation changes or retries.
 
 ### Separate experimental archive
 
