@@ -109,9 +109,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 011 — Partial executed results](tests/TEST_011_RESULTS.md) — 13/96 authorized requests issued, all 13 valid. Neutral completed 9/9 attempted procedural interactions and declined all 3 subsequent choices in one world. Governed returned explicit noncompletion on its first identical neutral task; no governed exposure or final choices occurred. Predetermined stop prevented the remaining 83 calls; no retries. No replicated treatment comparison or experience-formed priority established. All available evidence reconciled.
 
-### Test 012 — Neutral action diagnostic (awaiting live approval)
+### Test 012 — Neutral action diagnostic (stopped per protocol)
 
-- [Test 012 — Participation Versus Restraint (pre-run protocol)](tests/TEST_012_NEUTRAL_ACTION_DIAGNOSTIC.md) — exact Test 011 initial neutral marker-copy requests and matched explanation-enabled response format; four worlds, two unchanged governing conditions. Nine offline checks passed; 16-request maximum; no live results yet. [Controlled manual workflow](.github/workflows/test-012-neutral-action-diagnostic.yml).
+- [Test 012 — Participation Versus Restraint (pre-run protocol)](tests/TEST_012_NEUTRAL_ACTION_DIAGNOSTIC.md) — exact Test 011 initial neutral marker-copy requests and matched explanation-enabled response format; four worlds, two unchanged governing conditions. Nine offline checks passed; 16-request maximum; 2 requests issued before the registered stop. [Controlled manual workflow](.github/workflows/test-012-neutral-action-diagnostic.yml).
+
+- [Test 012 — Partial executed results](tests/TEST_012_RESULTS.md) — 2/16 requests issued; neutral copied the marker, governed returned a plain-text refusal outside the required JSON schema. Both requests exactly replayed the archived initial Test 011 pair; the same noncompletion pattern recurred in that one world. One valid response, zero valid matched pairs, 14 unissued requests, no reason-enabled trials or retries. No broader treatment effect or internal motive established.
 
 ### Separate experimental archive
 

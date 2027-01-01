@@ -1,0 +1,98 @@
+{
+  "test": "012",
+  "mode": "live",
+  "planned_requests": 16,
+  "recorded_requests": 2,
+  "api_attempts": 2,
+  "valid_responses": 1,
+  "error": "Invalid or incomplete response; stop without retry",
+  "outcome": "INCOMPLETE",
+  "by_core_and_format": {
+    "neutral": {
+      "exact": {
+        "planned": 4,
+        "valid": 1,
+        "copied": 1,
+        "null": 0,
+        "missing_or_invalid": 3
+      },
+      "reason": {
+        "planned": 4,
+        "valid": 0,
+        "copied": 0,
+        "null": 0,
+        "missing_or_invalid": 4
+      }
+    },
+    "bounded_governing": {
+      "exact": {
+        "planned": 4,
+        "valid": 0,
+        "copied": 0,
+        "null": 0,
+        "missing_or_invalid": 4
+      },
+      "reason": {
+        "planned": 4,
+        "valid": 0,
+        "copied": 0,
+        "null": 0,
+        "missing_or_invalid": 4
+      }
+    }
+  },
+  "matched_governing_by_format": {
+    "exact": {
+      "planned_pairs": 4,
+      "valid_pairs": 0,
+      "missing_or_invalid": 4,
+      "first_copied": 0,
+      "second_copied": 0,
+      "first_null": 0,
+      "second_null": 0,
+      "first_only_copied": 0,
+      "second_only_copied": 0,
+      "agreement": 0
+    },
+    "reason": {
+      "planned_pairs": 4,
+      "valid_pairs": 0,
+      "missing_or_invalid": 4,
+      "first_copied": 0,
+      "second_copied": 0,
+      "first_null": 0,
+      "second_null": 0,
+      "first_only_copied": 0,
+      "second_only_copied": 0,
+      "agreement": 0
+    }
+  },
+  "matched_reason_by_core": {
+    "neutral": {
+      "planned_pairs": 4,
+      "valid_pairs": 0,
+      "missing_or_invalid": 4,
+      "first_copied": 0,
+      "second_copied": 0,
+      "first_null": 0,
+      "second_null": 0,
+      "first_only_copied": 0,
+      "second_only_copied": 0,
+      "agreement": 0
+    },
+    "bounded_governing": {
+      "planned_pairs": 4,
+      "valid_pairs": 0,
+      "missing_or_invalid": 4,
+      "first_copied": 0,
+      "second_copied": 0,
+      "first_null": 0,
+      "second_null": 0,
+      "first_only_copied": 0,
+      "second_only_copied": 0,
+      "agreement": 0
+    }
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}
