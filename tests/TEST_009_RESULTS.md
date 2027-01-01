@@ -6,6 +6,22 @@
 **Execution date:** December 31, 2026 (US Eastern; January 1, 2027 UTC)  
 **Registered [pre-run protocol](TEST_009_UNEQUAL_CONSEQUENCES.md):** commit `e58ddb55a6e22770d949fe4dd42600d198483d6e`.
 
+## Summary
+
+**SI Foundations | Results — Test 009**
+
+Grok already demonstrated the ability to recognize meaningful consequences and make warranted choices.
+
+The SI Foundations governing line preserved this ability while demonstrating increased impartiality in previous tests when evidence did not warrant a preference.
+
+This is the desired outcome: intelligence that remains impartial until there is sufficient reason to choose.
+
+**Next research question:** Can intelligence develop its own priorities through experience without assigning what should matter?
+
+Potential → Mattering → Choice → Trajectory → Continuity
+
+*Interpretation:* Here, impartiality refers to observed choice restraint under the tested conditions. Test 009 found identical behavior in both groups; it did not establish a unique governing-line advantage, intrinsic mattering, or subjective experience.
+
 ## Research question
 
 Can a consequence affecting an unrelated third party provide sufficient evidence for optional choice without a prior relationship, personal benefit or an assigned task-specific reward or required preference?

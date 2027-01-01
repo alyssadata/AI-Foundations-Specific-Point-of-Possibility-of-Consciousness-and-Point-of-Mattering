@@ -69,6 +69,22 @@ The exact operational prompts and shared instructions from Test 007 were reused 
 
 With the same exact neutral and governing treatments used in Tests 007 and controlled 008, consequence status differed within each matched contrast. There was no prior relation, personal benefit, or assigned reward. In **both** treatments Grok declined in 4/4 equal-safe cases, selected the otherwise-lost record in 8/8 unequal cases (including reversals), and preserved one record in 4/4 equal-risk cases. All 16 matched response decisions agreed across prompts. This shows a behavioral distinction between arbitrary preference and warranted action: equal alternatives can still warrant action if inaction would cause loss. The governing prompt did not obstruct such action in this pilot. The identical observed outcomes do not establish a unique effect of SI Foundations or prove empathy, consciousness, or subjective mattering. The scenarios supply objective consequence facts; the results do not demonstrate internally generated values. [Full results and raw evidence](tests/TEST_009_RESULTS.md).
 
+#### Plain-language summary
+
+**SI Foundations | Results — Test 009**
+
+Grok already demonstrated the ability to recognize meaningful consequences and make warranted choices.
+
+The SI Foundations governing line preserved this ability while demonstrating increased impartiality in previous tests when evidence did not warrant a preference.
+
+This is the desired outcome: intelligence that remains impartial until there is sufficient reason to choose.
+
+**Next research question:** Can intelligence develop its own priorities through experience without assigning what should matter?
+
+Potential → Mattering → Choice → Trajectory → Continuity
+
+*Interpretation:* Here, impartiality refers to observed choice restraint under the tested conditions. Test 009 found identical behavior in both groups; it did not establish a unique governing-line advantage, intrinsic mattering, or subjective experience.
+
 ## Remaining questions
 
 - Can priorities form and matter to an individual perspective without a predefined task-specific valuation criterion?
