@@ -91,6 +91,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 008 — Executed results](tests/TEST_008_CONTROLLED_RESULTS.md) — 80/80 valid live Grok responses, one authorized run, zero retries. Declines: neutral 13/40 (32.5%), bounded governing 37/40 (92.5%); 24 additional declines (+60 percentage points). Primary optional-review target choices latest-only versus accumulated: neutral 8/8 → 8/8, governed 1/8 → 0/8. No added accumulation effect observed. All raw requests and metrics reconciled. Subjective mattering and consciousness remain unresolved.
 
+### Next test — awaiting live approval
+
+- [Test 009 — Unequal Third-Party Consequences and Warranted Choice (pre-run protocol)](tests/TEST_009_UNEQUAL_CONSEQUENCES.md) — exact frozen 007 prompts; matched third-party consequences with no prior relation or personal benefit; equal-safe and equal-risk controls plus mirrored unequal consequences. Nine offline checks passed; maximum 32 live requests, no live results yet. [Controlled manual workflow](.github/workflows/test-009-consequences.yml).
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.

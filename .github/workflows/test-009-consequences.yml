@@ -1,0 +1,52 @@
+name: Test 009 - Unequal third-party consequences
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Offline verification or live Grok pilot"
+        type: choice
+        options:
+          - dry-run
+          - live
+        default: dry-run
+      confirm_paid:
+        description: "I authorize up to 32 Grok requests; usage may incur charges"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: test-009-consequences
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline harness verification
+        run: |
+          python tests/test_009_unequal_consequences.py --mode dry-run --output-dir artifacts/dry-run
+          python tests/test_009_unequal_consequences.py --mode mock --output-dir artifacts/mock
+          python -m unittest discover -s tests -p test_009_unequal_consequences_checks.py
+      - name: Live authorization gate
+        if: inputs.mode == 'live' && !inputs.confirm_paid
+        run: |
+          echo "Live mode requires explicit paid-usage confirmation."
+          exit 1
+      - name: Run live pilot
+        if: inputs.mode == 'live' && inputs.confirm_paid
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: python tests/test_009_unequal_consequences.py --mode live --confirm-paid --output-dir artifacts/live
+      - name: Preserve run evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-009-consequences-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/
+          retention-days: 7
+          if-no-files-found: warn
