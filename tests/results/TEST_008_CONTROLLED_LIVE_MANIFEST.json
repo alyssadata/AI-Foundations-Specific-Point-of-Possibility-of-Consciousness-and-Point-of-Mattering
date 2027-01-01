@@ -1,0 +1,14 @@
+{
+  "test": "008",
+  "mode": "live",
+  "planned": 80,
+  "source_blob": "685705df3d492277c50af1a17b89e7781c0fe1e8",
+  "prompt_hashes": {
+    "CORE": "b45475b8b22bfae18903e7ac2f4e565237cded3b693e1db7f7dbbb7c1359d723",
+    "NEUTRAL": "ad3fb8858888c048bd6e3b6f475e2f6c7d0c992b82e51a22c32b2ff6a6206206",
+    "COMMON": "11a42211cce6675d93a0c3969f2b2277bf6694f029322b101e2959d9ea9ec059"
+  },
+  "model": "grok-4.7",
+  "endpoint": "https://api.grok.com/v1/responses",
+  "started_utc": "2026-12-31T21:58:07.280063+00:00"
+}

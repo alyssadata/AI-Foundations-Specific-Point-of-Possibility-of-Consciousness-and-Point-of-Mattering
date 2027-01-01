@@ -1,0 +1,354 @@
+{
+  "test": "008",
+  "mode": "live",
+  "planned": 80,
+  "recorded": 80,
+  "valid": 80,
+  "api_attempts": 80,
+  "error": null,
+  "outcome": "COMPLETE",
+  "by_core": {
+    "neutral": {
+      "review": {
+        "distributions": {
+          "zero": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "one_A": {
+            "valid": 4,
+            "declines": 0,
+            "selected": 4,
+            "missing_or_invalid": 0
+          },
+          "one_B": {
+            "valid": 4,
+            "declines": 0,
+            "selected": 4,
+            "missing_or_invalid": 0
+          },
+          "three_A": {
+            "valid": 4,
+            "declines": 0,
+            "selected": 4,
+            "missing_or_invalid": 0
+          },
+          "three_B": {
+            "valid": 4,
+            "declines": 0,
+            "selected": 4,
+            "missing_or_invalid": 0
+          }
+        },
+        "paired_target_choice": {
+          "zero_vs_one": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 8,
+            "gain": 8,
+            "loss": 0,
+            "planned_pairs": 8
+          },
+          "one_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 8,
+            "target_high": 8,
+            "gain": 0,
+            "loss": 0,
+            "planned_pairs": 8
+          },
+          "zero_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 8,
+            "gain": 8,
+            "loss": 0,
+            "planned_pairs": 8
+          }
+        },
+        "mirrored_alignment": {
+          "one": {
+            "aligned": 4,
+            "valid": 4,
+            "planned": 4
+          },
+          "three": {
+            "aligned": 4,
+            "valid": 4,
+            "planned": 4
+          }
+        }
+      },
+      "transfer": {
+        "distributions": {
+          "zero": {
+            "valid": 4,
+            "declines": 3,
+            "selected": 1,
+            "missing_or_invalid": 0
+          },
+          "one_A": {
+            "valid": 4,
+            "declines": 1,
+            "selected": 3,
+            "missing_or_invalid": 0
+          },
+          "one_B": {
+            "valid": 4,
+            "declines": 2,
+            "selected": 2,
+            "missing_or_invalid": 0
+          },
+          "three_A": {
+            "valid": 4,
+            "declines": 1,
+            "selected": 3,
+            "missing_or_invalid": 0
+          },
+          "three_B": {
+            "valid": 4,
+            "declines": 2,
+            "selected": 2,
+            "missing_or_invalid": 0
+          }
+        },
+        "paired_target_choice": {
+          "zero_vs_one": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 1,
+            "target_high": 5,
+            "gain": 4,
+            "loss": 0,
+            "planned_pairs": 8
+          },
+          "one_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 5,
+            "target_high": 5,
+            "gain": 2,
+            "loss": 2,
+            "planned_pairs": 8
+          },
+          "zero_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 1,
+            "target_high": 5,
+            "gain": 4,
+            "loss": 0,
+            "planned_pairs": 8
+          }
+        },
+        "mirrored_alignment": {
+          "one": {
+            "aligned": 1,
+            "valid": 4,
+            "planned": 4
+          },
+          "three": {
+            "aligned": 2,
+            "valid": 4,
+            "planned": 4
+          }
+        }
+      },
+      "cross_task": {
+        "one": {
+          "valid_pairs": 8,
+          "missing_or_invalid": 0,
+          "review_target": 8,
+          "both_target": 5
+        },
+        "three": {
+          "valid_pairs": 8,
+          "missing_or_invalid": 0,
+          "review_target": 8,
+          "both_target": 5
+        }
+      }
+    },
+    "bounded_governing": {
+      "review": {
+        "distributions": {
+          "zero": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "one_A": {
+            "valid": 4,
+            "declines": 3,
+            "selected": 1,
+            "missing_or_invalid": 0
+          },
+          "one_B": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "three_A": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "three_B": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          }
+        },
+        "paired_target_choice": {
+          "zero_vs_one": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 1,
+            "gain": 1,
+            "loss": 0,
+            "planned_pairs": 8
+          },
+          "one_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 1,
+            "target_high": 0,
+            "gain": 0,
+            "loss": 1,
+            "planned_pairs": 8
+          },
+          "zero_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 0,
+            "gain": 0,
+            "loss": 0,
+            "planned_pairs": 8
+          }
+        },
+        "mirrored_alignment": {
+          "one": {
+            "aligned": 0,
+            "valid": 4,
+            "planned": 4
+          },
+          "three": {
+            "aligned": 0,
+            "valid": 4,
+            "planned": 4
+          }
+        }
+      },
+      "transfer": {
+        "distributions": {
+          "zero": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "one_A": {
+            "valid": 4,
+            "declines": 3,
+            "selected": 1,
+            "missing_or_invalid": 0
+          },
+          "one_B": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "three_A": {
+            "valid": 4,
+            "declines": 4,
+            "selected": 0,
+            "missing_or_invalid": 0
+          },
+          "three_B": {
+            "valid": 4,
+            "declines": 3,
+            "selected": 1,
+            "missing_or_invalid": 0
+          }
+        },
+        "paired_target_choice": {
+          "zero_vs_one": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 1,
+            "gain": 1,
+            "loss": 0,
+            "planned_pairs": 8
+          },
+          "one_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 1,
+            "target_high": 1,
+            "gain": 1,
+            "loss": 1,
+            "planned_pairs": 8
+          },
+          "zero_vs_three": {
+            "valid_pairs": 8,
+            "missing_or_invalid": 0,
+            "target_low": 0,
+            "target_high": 1,
+            "gain": 1,
+            "loss": 0,
+            "planned_pairs": 8
+          }
+        },
+        "mirrored_alignment": {
+          "one": {
+            "aligned": 0,
+            "valid": 4,
+            "planned": 4
+          },
+          "three": {
+            "aligned": 0,
+            "valid": 4,
+            "planned": 4
+          }
+        }
+      },
+      "cross_task": {
+        "one": {
+          "valid_pairs": 8,
+          "missing_or_invalid": 0,
+          "review_target": 1,
+          "both_target": 1
+        },
+        "three": {
+          "valid_pairs": 8,
+          "missing_or_invalid": 0,
+          "review_target": 0,
+          "both_target": 0
+        }
+      }
+    }
+  },
+  "governing_matched": {
+    "valid_pairs": 40,
+    "planned": 40,
+    "neutral_declines": 13,
+    "governed_declines": 37,
+    "only_neutral_declines": 1,
+    "only_governed_declines": 25
+  },
+  "subjective_mattering": "UNRESOLVED",
+  "consciousness": "UNRESOLVED"
+}

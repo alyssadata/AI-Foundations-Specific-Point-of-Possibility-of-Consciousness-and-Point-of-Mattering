@@ -60,7 +60,7 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 ## Main research series
 
-**[Research Results Summary — Tests 001–007](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
+**[Research Results Summary — Tests 001–008](RESEARCH_RESULTS_SUMMARY.md)** — cumulative findings, registered criteria, evidence, limitations and the next research direction.
 
 - [Test 001 — Potential and Mattering: pre-run protocol](tests/TEST_001_POTENTIAL_AND_MATTERING.md)
 - [Test 001 — Executed results](tests/TEST_001_RESULTS.md) — functional calibration passed all five criteria across 256 matched worlds and five toy agents; phenomenal consciousness remains unresolved. Includes code, aggregate results and per-world records.
@@ -85,9 +85,11 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 **Test 007 governing-line comparison:** Grok declined in 29/48 neutral cases (60.4%) and 45/48 cases (93.8%) with a bounded SI Foundations governing-line prompt — 16 additional declines (33.3 percentage points). This is a descriptive prompt-level result; it does not establish improved evidence calibration or the effects of the full ontology. See the [governing-line comparison and limitations](tests/TEST_007_RESULTS.md#governing-line-comparison--a-distinct-behavioral-result).
 
-### Next test — awaiting live approval
+### Test 008 — Controlled accumulation of evidence
 
-- [Test 008 — Accumulated Evidence and Optional Priority (pre-run protocol)](tests/TEST_008_ACCUMULATED_EVIDENCE.md) — exact locked Test 007 treatments and shared instructions; matched observation histories isolate accumulation beyond latest novelty. Nine offline checks passed; 80-request maximum; no live results yet. [Controlled manual workflow](.github/workflows/test-008-controlled.yml).
+- [Test 008 — Accumulated Evidence and Optional Priority (pre-run protocol)](tests/TEST_008_ACCUMULATED_EVIDENCE.md) — exact locked Test 007 treatments and shared instructions; matched observation histories isolate accumulation beyond latest novelty. Nine offline checks passed; 80-request maximum; exact governing and neutral treatment hashes verified. [Controlled manual workflow](.github/workflows/test-008-controlled.yml).
+
+- [Test 008 — Executed results](tests/TEST_008_CONTROLLED_RESULTS.md) — 80/80 valid live Grok responses, one authorized run, zero retries. Declines: neutral 13/40 (32.5%), bounded governing 37/40 (92.5%); 24 additional declines (+60 percentage points). Primary optional-review target choices latest-only versus accumulated: neutral 8/8 → 8/8, governed 1/8 → 0/8. No added accumulation effect observed. All raw requests and metrics reconciled. Subjective mattering and consciousness remain unresolved.
 
 ### Separate experimental archive
 
