@@ -115,6 +115,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 012 — Partial executed results](tests/TEST_012_RESULTS.md) — 2/16 requests issued; neutral copied the marker, governed returned a plain-text refusal outside the required JSON schema. Both requests exactly replayed the archived initial Test 011 pair; the same noncompletion pattern recurred in that one world. One valid response, zero valid matched pairs, 14 unissued requests, no reason-enabled trials or retries. No broader treatment effect or internal motive established.
 
+### Engineering implementation — verified governance adapter
+
+[Separate offline implementation](implementation/README.md) — verifies the unchanged registered governing prompt, accepts only explicitly scoped host authorization and independently supplied conflict status, and separates permitted neutral operations from optional choices. 14 offline checks passed. No live model requests or evidence of corrected model behavior; no legacy test runner, protocol, result, or foundation text changed.
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
