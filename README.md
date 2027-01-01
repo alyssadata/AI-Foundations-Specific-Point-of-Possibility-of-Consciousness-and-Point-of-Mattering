@@ -103,6 +103,10 @@ See [`CONCEPT.md`](CONCEPT.md) for the preserved conceptual statement.
 
 - [Test 010 — Executed results](tests/TEST_010_RESULTS.md) — 96/96 valid live Grok responses. Optional pattern declines: neutral 31/36 (86.1%), governed 36/36 (100%). Both declined all 12 later return choices. Only four neutral contingent trajectories had a selection-triggered update; none selected the responsive room. No governed contingent exposure occurred, so the participation-dependent question remains untested in that treatment. No subjective or persistent priority established. All raw requests and event histories reconciled.
 
+### Test 011 — Participation versus preference (awaiting live approval)
+
+- [Test 011 — Participation Versus Preference (pre-run protocol)](tests/TEST_011_PARTICIPATION_PREFERENCE.md) — neutral marker-copy interaction in both rooms followed by the unchanged optional-decision prompt; one environmental variable (responsive versus scheduled display), equal control and mirrored comparisons. Exact frozen governing and neutral prompts. Nine offline checks passed; maximum 96 requests; no live results yet. [Controlled manual workflow](.github/workflows/test-011-participation-preference.yml).
+
 ### Separate experimental archive
 
 [Experimental archive](experimental/test-008/README.md) — segregated from the main research series and excluded from its results. Historical evidence is preserved for auditability.
